@@ -21,6 +21,68 @@ that project. This fork changes how the skill lints:
 - Harper runs as the native `harper-cli`, not as the Vale port.
   [harper/README.md](harper/README.md) has the comparison and the ignore list.
 
+## Example: assistant prose to technical writing
+
+The fixtures `vale/examples/slop.md` and `vale/examples/slop-rewritten.md` hold
+this example, so every number below comes from running the linters on them.
+
+**Before.** A typical assistant reply about a change:
+
+<!-- vale off -->
+> Great question! It's important to note that webhook delivery is a crucial part
+> of our ecosystem. I've implemented a robust, comprehensive retry mechanism that
+> seamlessly handles transient failures — ensuring that no event is ever lost.
+> Essentially, when a delivery fails, the system will intelligently retry up to 5
+> times, leveraging exponential backoff (from 2 seconds up to 32 seconds) in order
+> to avoid overwhelming the receiver. This is a game-changing improvement.
+> Furthermore, events that exhaust all retries are gracefully moved to a
+> dead-letter queue, where they can be inspected later. It's worth mentioning
+> that you should monitor the queue depth going forward. Let me know if you'd
+> like me to make any further changes!
+<!-- vale on -->
+
+**What the linters flag.** Vale reports 31 findings with the description
+profile:
+
+| Source | What it catches |
+|---|---|
+| `SimplifyWriting` | 4 lead-ins and closers: "It's important to note," "in order to," "It's worth mentioning," "Let me know if" |
+| `SimplifyWriting` | 7 model-favored words: crucial, ecosystem, robust, comprehensive, seamlessly, leveraging, game-changing |
+| `SimplifyWriting` | The em dash and the ambiguous "This is" |
+| ai-tells | "Great question" |
+| STE100 | 2 contractions, the passive "be inspected," the review words "avoid," "should" and "further," and a 7-sentence paragraph |
+| Google | 2 exclamation marks, "me" twice, "our," "will," the parenthetical and "in order to" |
+| Readability | Flesch–Kincaid grade 10.5 against a target below 8, and reading ease 45.5 against a target above 70 |
+
+`harper-cli` finds nothing, because the paragraph is grammatical. Its problems
+are style, not grammar.
+
+**After.** The rewrite keeps every fact. It keeps the 5 retries, the 2-to-32-second
+backoff and its reason, the dead-letter queue and the monitoring advice.
+
+> Webhook delivery retries a failed request up to 5 times. The retries use
+> exponential backoff from 2 seconds to 32 seconds, so they do not overwhelm the
+> receiver. An event that fails all 5 retries moves to a dead-letter queue, where
+> you can inspect it later. You should monitor the depth of that queue.
+
+| Measure | Before | After |
+|---|---|---|
+| Vale findings | 31 | 2 |
+| Words | 115 | 54 |
+| Flesch–Kincaid grade | 10.5 | below 8 |
+| Flesch reading ease | 45.5 | 68.3 |
+
+The two findings left are deliberate:
+
+- "should" stays, because the original gives advice. Changing it to "Monitor"
+  would turn the advice into a requirement.
+- Reading ease stays just under 70, because "exponential backoff" and
+  "dead-letter queue" are the correct terms.
+
+The rewrite also removes things no linter flags. "Intelligently," "gracefully,"
+"essentially" and "furthermore" add nothing. "No event is ever lost" goes
+because the text only supports a weaker claim: the failed events move to a queue.
+
 ## Install
 
 ```bash
