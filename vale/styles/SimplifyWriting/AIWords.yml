@@ -1,0 +1,39 @@
+extends: existence
+message: "'%s' is vague, promotional or model-favored. Use a direct verb, a concrete noun or a measurement."
+level: suggestion
+scope: ~code
+ignorecase: true
+tokens:
+  - comprehensive
+  - crucial
+  - cutting-edge
+  - delve
+  - effortless
+  - ecosystem
+  - empower
+  - facilitate
+  - foster
+  - fundamental
+  - game-changing
+  - innovative
+  - intricate
+  - journey
+  - landscape
+  - leverage
+  - multifaceted
+  - nuanced
+  - pivotal
+  - powerful
+  - realm
+  - revolutionary
+  - robust
+  - scalable
+  - seamless
+  - showcase
+  - significant
+  - tapestry
+  - transformative
+  - unlock
+  - utilize
+  - vibrant
+  - world-class

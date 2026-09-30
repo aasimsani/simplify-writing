@@ -1,0 +1,13 @@
+{
+  "name": "aasimsani-plugins",
+  "owner": { "name": "Aasim Sani" },
+  "metadata": { "description": "Aasim Sani's Claude Code plugins", "version": "0.1.0" },
+  "plugins": [
+    {
+      "name": "simplify-writing",
+      "source": "./",
+      "description": "Rewrite, author, audit and lint technical English with ASD-STE100 guidance. Lints with Vale and harper-cli only.",
+      "category": "writing"
+    }
+  ]
+}

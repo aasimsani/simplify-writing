@@ -1,0 +1,15 @@
+extends: existence
+message: "'%s' is a lead-in or filler. State the fact, topic or result directly."
+level: suggestion
+scope: ~code
+ignorecase: true
+tokens:
+  - it is important to note
+  - it is worth mentioning
+  - in today's rapidly evolving
+  - when it comes to
+  - at its core
+  - as we have seen
+  - in conclusion
+  - in order to
+  - at the end of the day

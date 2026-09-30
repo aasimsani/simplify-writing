@@ -1,0 +1,9 @@
+# Third-party Vale packages. `vale sync` downloads the pinned versions.
+vale/styles/Google/
+vale/styles/Readability/
+vale/styles/Microsoft/
+vale/styles/proselint/
+vale/styles/ai-tells/
+vale/styles/config/templates/
+vale/styles/.vale-config/
+.DS_Store
