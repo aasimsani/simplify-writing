@@ -4,6 +4,27 @@ The simplify-writing skill for Claude Code rewrites, writes, audits, and lints
 technical English. It follows ASD-STE100, the Simplified Technical English (STE)
 standard, Issue 9.
 
+## Install
+
+```bash
+brew install vale harper
+git clone https://github.com/aasimsani/simplify-writing.git ~/Documents/code/simplify-writing
+ln -s ~/Documents/code/simplify-writing ~/.claude/skills/simplify-writing
+cd ~/Documents/code/simplify-writing/vale && vale --no-global --config=description.ini sync
+```
+
+Start the skill with `/simplify-writing`. You can also ask Claude to "simplify
+this," "lint the English in docs/," or "audit this prose."
+
+The repository is also a Claude Code plugin marketplace with no hooks:
+
+```text
+/plugin marketplace add aasimsani/simplify-writing
+/plugin install simplify-writing@aasimsani-plugins
+```
+
+## What the fork changes
+
 The skill is a fork of Naman Bajpai's
 [ste-writing](https://github.com/bajpainaman/ste-writing). The chapters,
 references, cheatsheet, patterns, glossary, and STE100 Vale styles come from
@@ -90,25 +111,6 @@ The rewrite also removes text that no linter flags. The words "intelligently,"
 "gracefully," "essentially," and "furthermore" add nothing. The claim that "no
 event is ever lost" goes too, because the text supports only a weaker claim,
 that failed events move to a queue.
-
-## Install
-
-```bash
-brew install vale harper
-git clone https://github.com/aasimsani/simplify-writing.git ~/Documents/code/simplify-writing
-ln -s ~/Documents/code/simplify-writing ~/.claude/skills/simplify-writing
-cd ~/Documents/code/simplify-writing/vale && vale --no-global --config=description.ini sync
-```
-
-Start the skill with `/simplify-writing`. You can also ask Claude to "simplify
-this," "lint the English in docs/," or "audit this prose."
-
-The repository is also a Claude Code plugin marketplace with no hooks:
-
-```text
-/plugin marketplace add aasimsani/simplify-writing
-/plugin install simplify-writing@aasimsani-plugins
-```
 
 ## Run the linters directly
 
