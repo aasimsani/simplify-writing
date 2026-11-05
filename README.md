@@ -165,7 +165,38 @@ and safety decisions. This fork leaves out the upstream full-book dictionary
 build, so the `STE100Dictionary` rows in [vale/coverage.md](vale/coverage.md)
 fall back to contextual review.
 
+## Writing shape
+
+The plugin also ships a second skill, `writing-shape`, in
+[skills/writing-shape](skills/writing-shape/SKILL.md). It draws the narrative
+shape of a story, essay, or post with the StoryScope method from Russell et
+al. (arXiv:2604.03136). Claude answers the paper's 304 narrative questions,
+one dimension at a time. The skill scores the answers with the paper's
+released classifiers and its 61,000-story corpus. Then it writes an HTML
+report with these parts:
+
+- a shape profile across nine narrative dimensions
+- the paper's map of human and AI stories, with the text on it
+- the 30 core features that separate human from AI fiction
+- rarity, attribution, and per-dimension classifier evidence
+- the plot skeleton
+
+Set it up once:
+
+```bash
+python3 -m pip install -r skills/writing-shape/requirements.txt
+python3 skills/writing-shape/scripts/shape.py fetch
+```
+
+Then ask Claude for "the shape of this post" or "a writing-shape report for
+these stories." [references/method.md](skills/writing-shape/references/method.md)
+lists what comes from the paper and what the skill adds.
+[examples/inattentional-blindness](skills/writing-shape/examples/inattentional-blindness)
+holds a full worked run.
+
 ## License
 
 The skill uses the MIT License. [LICENSE](LICENSE) keeps the upstream copyright
-notice.
+notice. The StoryScope taxonomy, prompts, and encoder in `skills/writing-shape`
+are MIT-licensed by Jenna Russell. See
+[skills/writing-shape/data/STORYSCOPE_LICENSE](skills/writing-shape/data/STORYSCOPE_LICENSE).

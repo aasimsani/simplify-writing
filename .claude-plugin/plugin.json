@@ -1,9 +1,22 @@
 {
   "name": "simplify-writing",
-  "description": "Rewrite, author, audit and lint technical English with ASD-STE100 guidance. Lints with Vale and harper-cli only.",
-  "version": "0.1.0",
-  "author": { "name": "Aasim Sani" },
+  "description": "Rewrite, author, audit and lint technical English with ASD-STE100 guidance. Lints with Vale and harper-cli only. Also visualizes the narrative shape of any text with the StoryScope method.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Aasim Sani"
+  },
   "repository": "https://github.com/aasimsani/simplify-writing",
   "license": "MIT",
-  "keywords": ["writing", "documentation", "ste", "asd-ste100", "vale", "harper", "prose"]
+  "keywords": [
+    "writing",
+    "documentation",
+    "ste",
+    "asd-ste100",
+    "vale",
+    "harper",
+    "prose",
+    "narrative",
+    "storyscope",
+    "visualization"
+  ]
 }

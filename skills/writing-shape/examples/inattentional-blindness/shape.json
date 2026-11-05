@@ -1,0 +1,3613 @@
+{
+ "detector": {
+  "p_human_narrative": 0.9998332262039185,
+  "p_human_full": 0.9935605525970459,
+  "attribution": {
+   "claude": 0.0042848410084843636,
+   "deepseek": 4.6141012717271224e-05,
+   "gemini": 3.126435331068933e-06,
+   "gpt": 2.625893466756679e-05,
+   "human": 0.9952431321144104,
+   "kimi": 0.0003964958305004984
+  }
+ },
+ "shap": {
+  "base": 0.09500157833099365,
+  "by_dimension": {
+   "agents": 1.4196205566695426,
+   "social_networks": -1.5347467896572198,
+   "events": -0.43832990308874287,
+   "plot": -2.4553500769197854,
+   "setting": 1.2511645194026642,
+   "temporal_structure": 1.4684617606981192,
+   "revelation": 0.05887493319460191,
+   "perspective": -0.45453670871211216,
+   "situatedness": 2.7822284568101168,
+   "style": 2.8464588426140836
+  },
+  "toward_ai": [
+   {
+    "id": "PLT_MOR_007",
+    "name": "Post-Climax Denouement Length",
+    "dimension": "plot",
+    "value": "extended (multiple scenes/time jumps of aftermath/epilogue)",
+    "shap": -1.618651270866394
+   },
+   {
+    "id": "STY_CPX_012",
+    "name": "Sentence-structure repertoire",
+    "dimension": "style",
+    "value": "frequent_parallel_or_list-like_structures | frequent_fragments_or_elliptical_clauses",
+    "shap": -0.8304226847976679
+   },
+   {
+    "id": "STY_ALL_015",
+    "name": "Lexical register and consistency",
+    "dimension": "style",
+    "value": "consistently_neutral_conversational_standard",
+    "shap": -0.7012023329734802
+   },
+   {
+    "id": "SIT_MET_303",
+    "name": "Thematic Explicitness and Moralizing",
+    "dimension": "situatedness",
+    "value": "5",
+    "shap": -0.48615893721580505
+   },
+   {
+    "id": "STY_FIG_009",
+    "name": "Concrete vs abstract lexis balance",
+    "dimension": "style",
+    "value": "3",
+    "shap": -0.4380056858062744
+   },
+   {
+    "id": "SOC_REL_013",
+    "name": "Diversity of Communication Channels",
+    "dimension": "social_networks",
+    "value": "face_to_face_dialogue | digital_or_broadcast_media | letters_notes_or_diaries",
+    "shap": -0.385422254439618
+   },
+   {
+    "id": "STY_CPX_006",
+    "name": "Scene vs Summary Balance (Show vs Tell)",
+    "dimension": "style",
+    "value": "mostly_summary_or_tell",
+    "shap": -0.37523171305656433
+   },
+   {
+    "id": "SOC_REL_007",
+    "name": "Range of Relationship Types Present",
+    "dimension": "social_networks",
+    "value": "professional_or_economic | friendship_or_peer | mentorship_or_teaching",
+    "shap": -0.37319857720285654
+   },
+   {
+    "id": "EVT_CAU_001",
+    "name": "Explicitness of causal links",
+    "dimension": "events",
+    "value": "predominantly_explicit_causation",
+    "shap": -0.36275196075439453
+   },
+   {
+    "id": "STY_CPX_003",
+    "name": "Use of Sentence Fragments",
+    "dimension": "style",
+    "value": "present_and_stylistically_significant",
+    "shap": -0.34765127301216125
+   }
+  ],
+  "toward_human": [
+   {
+    "id": "STY_FIG_001",
+    "name": "Figurative Device Density",
+    "dimension": "style",
+    "value": "2",
+    "shap": 2.1405656337738037
+   },
+   {
+    "id": "SIT_MET_301",
+    "name": "Perceived Literary Ambition in Prose Style",
+    "dimension": "situatedness",
+    "value": "2",
+    "shap": 1.6555490493774414
+   },
+   {
+    "id": "STY_CPX_005",
+    "name": "Dominant Clause-Combining Strategy",
+    "dimension": "style",
+    "value": "paratactic_coordination_simple_chaining",
+    "shap": 1.2936288118362427
+   },
+   {
+    "id": "SET_ATM_017",
+    "name": "Dominant Sensory Modalities",
+    "dimension": "setting",
+    "value": "visual",
+    "shap": 0.9220221834257245
+   },
+   {
+    "id": "SIT_MET_202",
+    "name": "Intertextual Strategy Types",
+    "dimension": "situatedness",
+    "value": "explicit_named_reference_to_specific_texts_or_authors",
+    "shap": 0.8072141110897064
+   },
+   {
+    "id": "AGENT_ATTR_024",
+    "name": "Density of figurative language in character depiction",
+    "dimension": "agents",
+    "value": "2",
+    "shap": 0.7957189679145813
+   },
+   {
+    "id": "SIT_MET_104",
+    "name": "Narrator Address Mode",
+    "dimension": "situatedness",
+    "value": "direct_address_to_actual_reader",
+    "shap": 0.743296205997467
+   },
+   {
+    "id": "STY_ALL_017",
+    "name": "Allusion density",
+    "dimension": "style",
+    "value": "4",
+    "shap": 0.6426928639411926
+   },
+   {
+    "id": "SET_LOC_004",
+    "name": "Opening Spatial Grounding",
+    "dimension": "setting",
+    "value": "none_or_very_vague",
+    "shap": 0.565485417842865
+   },
+   {
+    "id": "STY_ALL_006",
+    "name": "Degree of Genre Pastiche",
+    "dimension": "style",
+    "value": "none_straight_style_without_pastiche",
+    "shap": 0.5337662696838379
+   }
+  ]
+ },
+ "rarity": {
+  "k": 25,
+  "mean_knn_distance": 43.657196044921875,
+  "percentile": 0.9995,
+  "neighbors": [
+   {
+    "title": "The Ghosts of Yarralumla",
+    "source": "human",
+    "distance": 42.36514663696289
+   },
+   {
+    "title": "Straight Teens Talk Queer",
+    "source": "human",
+    "distance": 42.54490280151367
+   },
+   {
+    "title": "The Hairbrush",
+    "source": "claude",
+    "distance": 42.60742950439453
+   },
+   {
+    "title": "Erotic Fantasy",
+    "source": "gpt",
+    "distance": 42.64404296875
+   },
+   {
+    "title": "THE ENIGMA OF EDWARD FITZGERALD",
+    "source": "human",
+    "distance": 43.06293487548828
+   },
+   {
+    "title": "The Turning Point of My Life",
+    "source": "human",
+    "distance": 43.18365478515625
+   },
+   {
+    "title": "The Defenestration of Ermintrude Inch",
+    "source": "human",
+    "distance": 43.19696807861328
+   },
+   {
+    "title": "Loophole",
+    "source": "human",
+    "distance": 43.25831985473633
+   }
+  ],
+  "neighbor_sources": {
+   "human": 20,
+   "claude": 4,
+   "gpt": 1,
+   "gemini": 0,
+   "deepseek": 0,
+   "kimi": 0
+  },
+  "by_dimension": {
+   "agents": 0.998,
+   "social_networks": 1.0,
+   "events": 0.9984,
+   "plot": 1.0,
+   "setting": 0.9992,
+   "temporal_structure": 1.0,
+   "revelation": 0.9988,
+   "perspective": 0.9992,
+   "situatedness": 1.0
+  }
+ },
+ "lda": {
+  "x": -3.2315256595611572,
+  "y": -0.9405831098556519
+ },
+ "centroids": {
+  "distance": {
+   "human": 45.59124755859375,
+   "claude": 46.66222381591797,
+   "gpt": 47.26161575317383,
+   "gemini": 47.778175354003906,
+   "deepseek": 47.58039855957031,
+   "kimi": 47.535064697265625
+  },
+  "nearest": "human",
+  "radius": {
+   "human": 21.373748779296875,
+   "claude": 19.25575828552246,
+   "gpt": 19.137752532958984,
+   "gemini": 19.243911743164062,
+   "deepseek": 19.38875389099121,
+   "kimi": 19.806791305541992
+  },
+  "radius_ratio": 2.133048723897912,
+  "farther_than_pct": 0.9981467814678147
+ },
+ "out_of_distribution": true,
+ "axis": {
+  "agents": {
+   "raw": 2.5990655422210693,
+   "pct": 0.9964083640836409,
+   "human_median": 0.8370315703157032,
+   "ai_median": 0.4311931119311193
+  },
+  "social_networks": {
+   "raw": 2.7933168411254883,
+   "pct": 0.981320213202132,
+   "human_median": 0.7612464124641246,
+   "ai_median": 0.45039770397703977
+  },
+  "events": {
+   "raw": 4.614931106567383,
+   "pct": 0.9956703567035671,
+   "human_median": 0.7518983189831898,
+   "ai_median": 0.4476752767527675
+  },
+  "plot": {
+   "raw": 1.3656893968582153,
+   "pct": 0.8963345633456334,
+   "human_median": 0.8146289462894629,
+   "ai_median": 0.4313407134071341
+  },
+  "setting": {
+   "raw": 7.508530139923096,
+   "pct": 0.9999835998359984,
+   "human_median": 0.7876014760147602,
+   "ai_median": 0.4446576465764658
+  },
+  "temporal_structure": {
+   "raw": 12.695713996887207,
+   "pct": 0.9998851988519886,
+   "human_median": 0.6932349323493235,
+   "ai_median": 0.46461664616646164
+  },
+  "revelation": {
+   "raw": 3.984571695327759,
+   "pct": 0.9978023780237802,
+   "human_median": 0.7442558425584256,
+   "ai_median": 0.4571217712177122
+  },
+  "perspective": {
+   "raw": 3.0527544021606445,
+   "pct": 0.9892742927429274,
+   "human_median": 0.8012136121361214,
+   "ai_median": 0.4318491184911849
+  },
+  "situatedness": {
+   "raw": 2.2879934310913086,
+   "pct": 0.9848626486264863,
+   "human_median": 0.8595161951619517,
+   "ai_median": 0.43019270192701925
+  },
+  "all": {
+   "raw": 3.6406307220458984,
+   "pct": 0.9999671996719968,
+   "human_median": 0.8879048790487905,
+   "ai_median": 0.42063140631406315
+  }
+ },
+ "core": [
+  {
+   "label": "Thematic explicitness and moralizing",
+   "theme": "Thematic over-determination",
+   "lean": "ai",
+   "id": "SIT_MET_303",
+   "option": null,
+   "kind": "numeric",
+   "doc": 5.0,
+   "human": 3.2834256329113924,
+   "ai": 3.9361002873223914,
+   "paper_human": 3.28,
+   "paper_ai": 3.94,
+   "lo": 1,
+   "hi": 5,
+   "t": -1.630061326094724,
+   "per_source": {
+    "human": 3.2834256329113924,
+    "claude": 3.913934022648941,
+    "gpt": 3.916289592760181,
+    "gemini": 4.01999015263417,
+    "deepseek": 3.9413905005408596,
+    "kimi": 3.888976300521192,
+    "ai": 3.9361002873223914
+   }
+  },
+  {
+   "label": "Moral / philosophical weighting",
+   "theme": "Thematic over-determination",
+   "lean": "ai",
+   "id": "SIT_GEN_010",
+   "option": null,
+   "kind": "numeric",
+   "doc": 4.0,
+   "human": 3.259808281450736,
+   "ai": 3.6808477144375136,
+   "paper_human": 3.26,
+   "paper_ai": 3.68,
+   "lo": 1,
+   "hi": 5,
+   "t": -0.7580104393036964,
+   "per_source": {
+    "human": 3.259808281450736,
+    "claude": 3.7589364844903987,
+    "gpt": 3.8432336742722266,
+    "gemini": 3.5735380980507974,
+    "deepseek": 3.5966171698298752,
+    "kimi": 3.6319205428262364,
+    "ai": 3.6808477144375136
+   }
+  },
+  {
+   "label": "Thematic unity",
+   "theme": "Thematic over-determination",
+   "lean": "ai",
+   "id": "PLT_THM_008",
+   "option": null,
+   "kind": "numeric",
+   "doc": 5.0,
+   "human": 4.408811272077793,
+   "ai": 4.73781499328541,
+   "paper_human": 4.41,
+   "paper_ai": 4.74,
+   "lo": 1,
+   "hi": 5,
+   "t": -0.7969059004932639,
+   "per_source": {
+    "human": 4.408811272077793,
+    "claude": 4.796488112853901,
+    "gpt": 4.8277975484381175,
+    "gemini": 4.685188847142575,
+    "deepseek": 4.642948781209908,
+    "kimi": 4.736681136543015,
+    "ai": 4.73781499328541
+   }
+  },
+  {
+   "label": "Narrator comments on the theme",
+   "theme": "Thematic over-determination",
+   "lean": "ai",
+   "id": "SIT_MET_501",
+   "option": "yes",
+   "kind": "option",
+   "doc": 1.0,
+   "human": 0.5160550458715596,
+   "ai": 0.7636101453855879,
+   "paper_human": 0.52,
+   "paper_ai": 0.77,
+   "lo": 0,
+   "hi": 1,
+   "t": -0.9548979402099389,
+   "per_source": {
+    "human": 0.5160550458715596,
+    "claude": 0.8004745896776745,
+    "gpt": 0.8464271614686143,
+    "gemini": 0.7631865413161801,
+    "deepseek": 0.7396408839779005,
+    "kimi": 0.6684423399427839,
+    "ai": 0.7636101453855879
+   }
+  },
+  {
+   "label": "Dialogue as philosophical debate",
+   "theme": "Thematic over-determination",
+   "lean": "ai",
+   "id": "PER_DIA_003",
+   "option": "philosophical_or_thematic_debate",
+   "kind": "option",
+   "doc": 1.0,
+   "human": 0.34065499158998713,
+   "ai": 0.5858886046053926,
+   "paper_human": 0.34,
+   "paper_ai": 0.59,
+   "lo": 0,
+   "hi": 1,
+   "t": -1.6886404367764751,
+   "per_source": {
+    "human": 0.34065499158998713,
+    "claude": 0.5609924190213645,
+    "gpt": 0.6571203621690779,
+    "gemini": 0.5790977147360126,
+    "deepseek": 0.5400275373721479,
+    "kimi": 0.5922139205662603,
+    "ai": 0.5858886046053926
+   }
+  },
+  {
+   "label": "References are implicit echoes",
+   "theme": "Thematic over-determination",
+   "lean": "ai",
+   "id": "SIT_MET_008",
+   "option": "Primarily implicit echoes (genres, archetypes, unnamed myths)",
+   "kind": "option",
+   "doc": 0.0,
+   "human": 0.5015813401858075,
+   "ai": 0.7219434441230297,
+   "paper_human": 0.5,
+   "paper_ai": 0.72,
+   "lo": 0,
+   "hi": 1,
+   "t": 3.276168775048092,
+   "per_source": {
+    "human": 0.5015813401858075,
+    "claude": 0.658493353028065,
+    "gpt": 0.7800511508951407,
+    "gemini": 0.7555621185272692,
+    "deepseek": 0.7273084865768512,
+    "kimi": 0.6882682662995379,
+    "ai": 0.7219434441230297
+   }
+  },
+  {
+   "label": "Emotion shown through the body",
+   "theme": "Sensory and embodied performativity",
+   "lean": "ai",
+   "id": "AGENT_EMO_009",
+   "option": "embodied_sensations_and_metaphors",
+   "kind": "option",
+   "doc": 0.0,
+   "human": 0.38780343398460626,
+   "ai": 0.807914051278015,
+   "paper_human": 0.38,
+   "paper_ai": 0.81,
+   "lo": 0,
+   "hi": 1,
+   "t": 1.9230983889030377,
+   "per_source": {
+    "human": 0.38780343398460626,
+    "claude": 0.6754282339043118,
+    "gpt": 0.7912077104642015,
+    "gemini": 0.8543717999212288,
+    "deepseek": 0.8515786367660076,
+    "kimi": 0.8668895005898545,
+    "ai": 0.807914051278015
+   }
+  },
+  {
+   "label": "Setting mirrors inner state",
+   "theme": "Sensory and embodied performativity",
+   "lean": "ai",
+   "id": "SET_ATM_022",
+   "option": null,
+   "kind": "numeric",
+   "doc": 1.0,
+   "human": 3.5856337192045116,
+   "ai": 4.069886016890761,
+   "paper_human": 3.58,
+   "paper_ai": 4.07,
+   "lo": 1,
+   "hi": 5,
+   "t": 6.339435107605337,
+   "per_source": {
+    "human": 3.5856337192045116,
+    "claude": 3.9047665944455385,
+    "gpt": 4.041732283464567,
+    "gemini": 4.157573370100453,
+    "deepseek": 4.084809130263675,
+    "kimi": 4.1604525332021645,
+    "ai": 4.069886016890761
+   }
+  },
+  {
+   "label": "Environmental emphasis",
+   "theme": "Sensory and embodied performativity",
+   "lean": "ai",
+   "id": "SET_LOC_014",
+   "option": null,
+   "kind": "numeric",
+   "doc": 1.0,
+   "human": 2.8464049055484124,
+   "ai": 3.216721130753179,
+   "paper_human": 2.83,
+   "paper_ai": 3.21,
+   "lo": 1,
+   "hi": 5,
+   "t": 5.986022161268902,
+   "per_source": {
+    "human": 2.8464049055484124,
+    "claude": 3.0806578688201696,
+    "gpt": 3.2364173228346456,
+    "gemini": 3.3671097981290004,
+    "deepseek": 3.1069460842188117,
+    "kimi": 3.2924741760944416,
+    "ai": 3.216721130753179
+   }
+  },
+  {
+   "label": "Smell imagery",
+   "theme": "Sensory and embodied performativity",
+   "lean": "ai",
+   "id": "SET_ATM_017",
+   "option": "olfactory",
+   "kind": "option",
+   "doc": 0.0,
+   "human": 0.5736326772821679,
+   "ai": 0.8240285050592543,
+   "paper_human": 0.57,
+   "paper_ai": 0.82,
+   "lo": 0,
+   "hi": 1,
+   "t": 3.2909034961750305,
+   "per_source": {
+    "human": 0.5736326772821679,
+    "claude": 0.6908607445341737,
+    "gpt": 0.868996062992126,
+    "gemini": 0.886164451009355,
+    "deepseek": 0.8085399449035813,
+    "kimi": 0.8655189375307427,
+    "ai": 0.8240285050592543
+   }
+  },
+  {
+   "label": "Sensory density",
+   "theme": "Sensory and embodied performativity",
+   "lean": "ai",
+   "id": "SET_ATM_005",
+   "option": null,
+   "kind": "numeric",
+   "doc": 1.0,
+   "human": 3.667887184562098,
+   "ai": 3.9256255290666773,
+   "paper_human": 3.66,
+   "paper_ai": 3.93,
+   "lo": 1,
+   "hi": 5,
+   "t": 11.3511458090967,
+   "per_source": {
+    "human": 3.667887184562098,
+    "claude": 3.7973212527082922,
+    "gpt": 3.958759842519685,
+    "gemini": 3.9716367933819186,
+    "deepseek": 3.9274891774891776,
+    "kimi": 3.9728480078701427,
+    "ai": 3.9256255290666773
+   }
+  },
+  {
+   "label": "Depth of interior access",
+   "theme": "Sensory and embodied performativity",
+   "lean": "ai",
+   "id": "PER_FOC_001",
+   "option": null,
+   "kind": "numeric",
+   "doc": 2.0,
+   "human": 3.6783596837944663,
+   "ai": 3.928284736158659,
+   "paper_human": 3.67,
+   "paper_ai": 3.93,
+   "lo": 1,
+   "hi": 5,
+   "t": 7.715451964170233,
+   "per_source": {
+    "human": 3.6783596837944663,
+    "claude": 3.9315742837452006,
+    "gpt": 3.943062248008654,
+    "gemini": 3.9081692913385826,
+    "deepseek": 3.9311565696302124,
+    "kimi": 3.9274478961856074,
+    "ai": 3.928284736158659
+   }
+  },
+  {
+   "label": "Continuity of the causal chain",
+   "theme": "Structural streamlining",
+   "lean": "ai",
+   "id": "EVT_CAU_002",
+   "option": null,
+   "kind": "numeric",
+   "doc": 3.0,
+   "human": 3.916444180757441,
+   "ai": 4.197335537320188,
+   "paper_human": 3.92,
+   "paper_ai": 4.2,
+   "lo": 1,
+   "hi": 5,
+   "t": 4.262628626141864,
+   "per_source": {
+    "human": 3.916444180757441,
+    "claude": 4.080945347119646,
+    "gpt": 4.131431382193802,
+    "gemini": 4.2371062992125985,
+    "deepseek": 4.277859742303531,
+    "kimi": 4.259193706981318,
+    "ai": 4.197335537320188
+   }
+  },
+  {
+   "label": "Spatial granularity",
+   "theme": "Structural streamlining",
+   "lean": "ai",
+   "id": "SET_LOC_002",
+   "option": null,
+   "kind": "numeric",
+   "doc": 0.0,
+   "human": 2.269607358322619,
+   "ai": 2.530552383952124,
+   "paper_human": 2.27,
+   "paper_ai": 2.53,
+   "lo": 0,
+   "hi": 3,
+   "t": 9.697645616533237,
+   "per_source": {
+    "human": 2.269607358322619,
+    "claude": 2.4634626748079573,
+    "gpt": 2.687007874015748,
+    "gemini": 2.492466765140325,
+    "deepseek": 2.4411648957103504,
+    "kimi": 2.568617806197737,
+    "ai": 2.530552383952124
+   }
+  },
+  {
+   "label": "Resolution by protagonist choice",
+   "theme": "Structural streamlining",
+   "lean": "ai",
+   "id": "PLT_CON_007",
+   "option": "primarily_protagonist_choice",
+   "kind": "option",
+   "doc": 1.0,
+   "human": 0.46024691358024694,
+   "ai": 0.6944313262495081,
+   "paper_human": 0.46,
+   "paper_ai": 0.69,
+   "lo": 0,
+   "hi": 1,
+   "t": -1.3048207191400343,
+   "per_source": {
+    "human": 0.46024691358024694,
+    "claude": 0.7630439062807639,
+    "gpt": 0.6396617835021139,
+    "gemini": 0.6827491138243403,
+    "deepseek": 0.6891599449144206,
+    "kimi": 0.6976103845019176,
+    "ai": 0.6944313262495081
+   }
+  },
+  {
+   "label": "Lead introduced by description",
+   "theme": "Structural streamlining",
+   "lean": "ai",
+   "id": "AGENT_ATTR_001",
+   "option": "external description (appearance/background summary)",
+   "kind": "option",
+   "doc": 0.0,
+   "human": 0.2971586424625099,
+   "ai": 0.5184558476310405,
+   "paper_human": 0.3,
+   "paper_ai": 0.52,
+   "lo": 0,
+   "hi": 1,
+   "t": 2.342803413338214,
+   "per_source": {
+    "human": 0.2971586424625099,
+    "claude": 0.4705650718645403,
+    "gpt": 0.4555468135326515,
+    "gemini": 0.6690619155428684,
+    "deepseek": 0.5985049670502607,
+    "kimi": 0.39874164372788046,
+    "ai": 0.5184558476310405
+   }
+  },
+  {
+   "label": "No subplots",
+   "theme": "Structural streamlining",
+   "lean": "ai",
+   "id": "PLT_THM_009",
+   "option": "no_subplots",
+   "kind": "option",
+   "doc": 0.0,
+   "human": 0.5758624098052783,
+   "ai": 0.789150460593654,
+   "paper_human": 0.57,
+   "paper_ai": 0.79,
+   "lo": 0,
+   "hi": 1,
+   "t": 3.699928137918277,
+   "per_source": {
+    "human": 0.5758624098052783,
+    "claude": 0.7379615952732644,
+    "gpt": 0.7856440511307768,
+    "gemini": 0.8129616862011229,
+    "deepseek": 0.8060612024008659,
+    "kimi": 0.8031093181147299,
+    "ai": 0.789150460593654
+   }
+  },
+  {
+   "label": "Resolved by inner understanding",
+   "theme": "Structural streamlining",
+   "lean": "ai",
+   "id": "EVT_SCH_004",
+   "option": "resolved_through_internal_understanding_or_acceptance",
+   "kind": "option",
+   "doc": 1.0,
+   "human": 0.26838235294117646,
+   "ai": 0.47068716487604123,
+   "paper_human": 0.27,
+   "paper_ai": 0.47,
+   "lo": 0,
+   "hi": 1,
+   "t": -2.616412482044072,
+   "per_source": {
+    "human": 0.26838235294117646,
+    "claude": 0.5910891089108911,
+    "gpt": 0.4291077956723644,
+    "gemini": 0.44513765102000397,
+    "deepseek": 0.4460595273410462,
+    "kimi": 0.4421802354337719,
+    "ai": 0.47068716487604123
+   }
+  },
+  {
+   "label": "Opening spatial grounding",
+   "theme": "Structural streamlining",
+   "lean": "ai",
+   "id": "SET_LOC_004",
+   "option": null,
+   "kind": "numeric",
+   "doc": 0.0,
+   "human": 2.122798337621215,
+   "ai": 2.325657441150399,
+   "paper_human": 2.12,
+   "paper_ai": 2.33,
+   "lo": 0,
+   "hi": 3,
+   "t": 11.464397706045377,
+   "per_source": {
+    "human": 2.122798337621215,
+    "claude": 2.3027197477335437,
+    "gpt": 2.3382932597556167,
+    "gemini": 2.383213476504778,
+    "deepseek": 2.2753765875750713,
+    "kimi": 2.3287078043499654,
+    "ai": 2.325657441150399
+   }
+  },
+  {
+   "label": "Investment before the threat",
+   "theme": "Structural streamlining",
+   "lean": "ai",
+   "id": "REV_SUS_007",
+   "option": null,
+   "kind": "numeric",
+   "doc": 2.0,
+   "human": 2.7678165464070377,
+   "ai": 2.993368882942091,
+   "paper_human": 2.76,
+   "paper_ai": 2.99,
+   "lo": 1,
+   "hi": 5,
+   "t": 4.404161349876822,
+   "per_source": {
+    "human": 2.7678165464070377,
+    "claude": 3.0872218940736365,
+    "gpt": 3.1118654073199528,
+    "gemini": 2.9204802676901878,
+    "deepseek": 2.926949169206568,
+    "kimi": 2.920428838398741,
+    "ai": 2.993368882942091
+   }
+  },
+  {
+   "label": "Names specific texts or authors",
+   "theme": "Intertextual richness",
+   "lean": "human",
+   "id": "SIT_MET_202",
+   "option": "explicit_named_reference_to_specific_texts_or_authors",
+   "kind": "option",
+   "doc": 1.0,
+   "human": 0.463925677011267,
+   "ai": 0.23734183442548754,
+   "paper_human": 0.47,
+   "paper_ai": 0.24,
+   "lo": 0,
+   "hi": 1,
+   "t": 3.3658982779665214,
+   "per_source": {
+    "human": 0.463925677011267,
+    "claude": 0.2858690300344658,
+    "gpt": 0.2086366319102892,
+    "gemini": 0.198858042921835,
+    "deepseek": 0.21477038056839415,
+    "kimi": 0.2785917986035992,
+    "ai": 0.23734183442548754
+   }
+  },
+  {
+   "label": "Balanced explicit/implicit references",
+   "theme": "Intertextual richness",
+   "lean": "human",
+   "id": "SIT_MET_008",
+   "option": "Balanced mix of explicit and implicit",
+   "kind": "option",
+   "doc": 0.0,
+   "human": 0.3628187388812018,
+   "ai": 0.15689631422555445,
+   "paper_human": 0.37,
+   "paper_ai": 0.16,
+   "lo": 0,
+   "hi": 1,
+   "t": -0.7619195164777388,
+   "per_source": {
+    "human": 0.3628187388812018,
+    "claude": 0.1584441161989168,
+    "gpt": 0.134467833956325,
+    "gemini": 0.14697775152589093,
+    "deepseek": 0.13570655915035892,
+    "kimi": 0.20887009538794374,
+    "ai": 0.15689631422555445
+   }
+  },
+  {
+   "label": "Fourth-wall permeability",
+   "theme": "Reader engagement",
+   "lean": "human",
+   "id": "SIT_MET_004",
+   "option": null,
+   "kind": "numeric",
+   "doc": 3.0,
+   "human": 0.6701255064729716,
+   "ai": 0.38926385800586394,
+   "paper_human": 0.67,
+   "paper_ai": 0.39,
+   "lo": 0,
+   "hi": 3,
+   "t": 9.295452605377287,
+   "per_source": {
+    "human": 0.6701255064729716,
+    "claude": 0.4728705071393402,
+    "gpt": 0.48298583792289534,
+    "gemini": 0.3828509549123843,
+    "deepseek": 0.2322745599370636,
+    "kimi": 0.37545481364932637,
+    "ai": 0.38926385800586394
+   }
+  },
+  {
+   "label": "Direct reader address",
+   "theme": "Reader engagement",
+   "lean": "human",
+   "id": "PER_POV_009",
+   "option": null,
+   "kind": "numeric",
+   "doc": 2.0,
+   "human": 0.28122529644268773,
+   "ai": 0.06968874198244993,
+   "paper_human": 0.28,
+   "paper_ai": 0.07,
+   "lo": 0,
+   "hi": 2,
+   "t": 9.1251900313068,
+   "per_source": {
+    "human": 0.28122529644268773,
+    "claude": 0.13379935020183126,
+    "gpt": 0.10463172386665355,
+    "gemini": 0.03582677165354331,
+    "deepseek": 0.022619984264358774,
+    "kimi": 0.05161226897365317,
+    "ai": 0.06968874198244993
+   }
+  },
+  {
+   "label": "Recontextualization after surprise",
+   "theme": "Temporal complexity",
+   "lean": "human",
+   "id": "REV_SUR_003",
+   "option": null,
+   "kind": "numeric",
+   "doc": 2.0,
+   "human": 3.290006919047148,
+   "ai": 2.954703764191968,
+   "paper_human": 3.28,
+   "paper_ai": 2.95,
+   "lo": 1,
+   "hi": 5,
+   "t": -2.847285360629281,
+   "per_source": {
+    "human": 3.290006919047148,
+    "claude": 2.8832447332152,
+    "gpt": 2.98258559622196,
+    "gemini": 3.007085916740478,
+    "deepseek": 2.8989283256316978,
+    "kimi": 3.0016720763253666,
+    "ai": 2.954703764191968
+   }
+  },
+  {
+   "label": "Chronological discontinuity",
+   "theme": "Temporal complexity",
+   "lean": "human",
+   "id": "TMP_ORD_010",
+   "option": null,
+   "kind": "numeric",
+   "doc": 4.0,
+   "human": 2.403595416831292,
+   "ai": 2.1194223656252458,
+   "paper_human": 2.4,
+   "paper_ai": 2.12,
+   "lo": 1,
+   "hi": 5,
+   "t": 6.617719823866054,
+   "per_source": {
+    "human": 2.403595416831292,
+    "claude": 2.1292450044295697,
+    "gpt": 2.176204523107178,
+    "gemini": 2.107283464566929,
+    "deepseek": 2.0257645786213,
+    "kimi": 2.1586037364798427,
+    "ai": 2.1194223656252458
+   }
+  },
+  {
+   "label": "Time jumps that delay reveals",
+   "theme": "Temporal complexity",
+   "lean": "human",
+   "id": "REV_DIS_003",
+   "option": null,
+   "kind": "numeric",
+   "doc": 3.0,
+   "human": 1.9652070771967975,
+   "ai": 1.683083764585506,
+   "paper_human": 1.96,
+   "paper_ai": 1.68,
+   "lo": 1,
+   "hi": 5,
+   "t": 4.667874566002052,
+   "per_source": {
+    "human": 1.9652070771967975,
+    "claude": 1.778499704666273,
+    "gpt": 1.7707595434868162,
+    "gemini": 1.626021060919201,
+    "deepseek": 1.535542227902861,
+    "kimi": 1.7047309924264777,
+    "ai": 1.683083764585506
+   }
+  },
+  {
+   "label": "Anachrony intensity",
+   "theme": "Temporal complexity",
+   "lean": "human",
+   "id": "TMP_ORD_002",
+   "option": null,
+   "kind": "numeric",
+   "doc": 4.0,
+   "human": 2.5869221651521137,
+   "ai": 2.3112260958526796,
+   "paper_human": 2.58,
+   "paper_ai": 2.31,
+   "lo": 1,
+   "hi": 5,
+   "t": 6.125491409575155,
+   "per_source": {
+    "human": 2.5869221651521137,
+    "claude": 2.415788955605867,
+    "gpt": 2.442772861356932,
+    "gemini": 2.200984251968504,
+    "deepseek": 2.179860359917396,
+    "kimi": 2.316715830875123,
+    "ai": 2.3112260958526796
+   }
+  },
+  {
+   "label": "Location variety",
+   "theme": "Narrative diversity",
+   "lean": "human",
+   "id": "SET_LOC_011",
+   "option": null,
+   "kind": "numeric",
+   "doc": 3.0,
+   "human": 1.3459598457125903,
+   "ai": 1.0848064884444268,
+   "paper_human": 1.34,
+   "paper_ai": 1.08,
+   "lo": 0,
+   "hi": 4,
+   "t": 7.333597130780786,
+   "per_source": {
+    "human": 1.3459598457125903,
+    "claude": 1.0741579673035258,
+    "gpt": 1.1630905511811023,
+    "gemini": 1.1100935499753817,
+    "deepseek": 1.0261707988980717,
+    "kimi": 1.0505656665027054,
+    "ai": 1.0848064884444268
+   }
+  },
+  {
+   "label": "Dialogue-to-narration proportion",
+   "theme": "Narrative diversity",
+   "lean": "human",
+   "id": "PER_DIA_001",
+   "option": null,
+   "kind": "numeric",
+   "doc": 2.0,
+   "human": 2.9459112034015624,
+   "ai": 2.706000432960069,
+   "paper_human": 2.95,
+   "paper_ai": 2.7,
+   "lo": 1,
+   "hi": 5,
+   "t": -2.94276255985031,
+   "per_source": {
+    "human": 2.9459112034015624,
+    "claude": 2.6897706015555776,
+    "gpt": 2.7570360165321786,
+    "gemini": 2.7529052590112273,
+    "deepseek": 2.6300157356412273,
+    "kimi": 2.7003539127015337,
+    "ai": 2.706000432960069
+   }
+  },
+  {
+   "label": "Subplots parallel the theme",
+   "theme": "Narrative diversity",
+   "lean": "human",
+   "id": "PLT_THM_009",
+   "option": "directly_thematically_parallel",
+   "kind": "option",
+   "doc": 1.0,
+   "human": 0.4211722842739943,
+   "ai": 0.2089992913943784,
+   "paper_human": 0.42,
+   "paper_ai": 0.21,
+   "lo": 0,
+   "hi": 1,
+   "t": 3.7280932783675484,
+   "per_source": {
+    "human": 0.4211722842739943,
+    "claude": 0.26105366814377157,
+    "gpt": 0.2136676499508358,
+    "gemini": 0.18585639712400276,
+    "deepseek": 0.19029814031289974,
+    "kimi": 0.1941355898848765,
+    "ai": 0.2089992913943784
+   }
+  },
+  {
+   "label": "Morally ambivalent protagonist",
+   "theme": "Narrative diversity",
+   "lean": "human",
+   "id": "PLT_MOR_002",
+   "option": "ambivalent_or_morally_mixed",
+   "kind": "option",
+   "doc": 0.0,
+   "human": 0.5855250148309274,
+   "ai": 0.37801566374119405,
+   "paper_human": 0.59,
+   "paper_ai": 0.38,
+   "lo": 0,
+   "hi": 1,
+   "t": -1.8216801399842868,
+   "per_source": {
+    "human": 0.5855250148309274,
+    "claude": 0.3420949005709785,
+    "gpt": 0.46603087208730704,
+    "gemini": 0.3145502906117624,
+    "deepseek": 0.38892713147802144,
+    "kimi": 0.37830661815321076,
+    "ai": 0.37801566374119405
+   }
+  },
+  {
+   "label": "Emotions named outright",
+   "theme": "Narrative diversity",
+   "lean": "human",
+   "id": "AGENT_EMO_009",
+   "option": "explicit_emotion_labels",
+   "kind": "option",
+   "doc": 0.0,
+   "human": 0.28685612788632325,
+   "ai": 0.08065563448180871,
+   "paper_human": 0.29,
+   "paper_ai": 0.08,
+   "lo": 0,
+   "hi": 1,
+   "t": -0.3911515106008123,
+   "per_source": {
+    "human": 0.28685612788632325,
+    "claude": 0.17011222681630242,
+    "gpt": 0.07749803304484658,
+    "gemini": 0.049330445057109096,
+    "deepseek": 0.0697354185108685,
+    "kimi": 0.03666928824223358,
+    "ai": 0.08065563448180871
+   }
+  }
+ ],
+ "core_index": 0.9472791842975026,
+ "fingerprints": {
+  "human": {
+   "matches": 2,
+   "of": 5,
+   "rows": [
+    {
+     "label": "Lead introduced in dialogue",
+     "id": "AGENT_ATTR_001",
+     "doc": 0.0,
+     "source_mean": 0.10191397000789267,
+     "others_mean": 0.0049779631670077125,
+     "match": false
+    },
+    {
+     "label": "Single focal character",
+     "id": "PER_FOC_002",
+     "doc": 1.0,
+     "source_mean": 0.7950592885375494,
+     "others_mean": 0.9085704167158541,
+     "match": false
+    },
+    {
+     "label": "No direct address",
+     "id": "SIT_MET_104",
+     "doc": 0.0,
+     "source_mean": 0.7944230198754079,
+     "others_mean": 0.9436966190419963,
+     "match": true
+    },
+    {
+     "label": "Back-loaded revelations",
+     "id": "REV_DIS_001",
+     "doc": 0.0,
+     "source_mean": 0.6629102412020561,
+     "others_mean": 0.47959464777646593,
+     "match": false
+    },
+    {
+     "label": "Crossover-genre ambition",
+     "id": "SIT_MET_012",
+     "doc": 0.0,
+     "source_mean": 0.6338835623208461,
+     "others_mean": 0.7868936337695562,
+     "match": true
+    }
+   ]
+  },
+  "claude": {
+   "matches": 3,
+   "of": 5,
+   "rows": [
+    {
+     "label": "Strength of event escalation",
+     "id": "EVT_SCH_003",
+     "doc": 2.0,
+     "source_mean": 3.1876601616400553,
+     "others_mean": 3.666863683826861,
+     "match": true
+    },
+    {
+     "label": "Event-type diversity",
+     "id": "EVT_TYP_004",
+     "doc": 2.0,
+     "source_mean": 1.2063023141309699,
+     "others_mean": 1.5115294488313018,
+     "match": false
+    },
+    {
+     "label": "Ends on an epilogue",
+     "id": "TMP_ORD_014",
+     "doc": 0.0,
+     "source_mean": 0.14666797913180432,
+     "others_mean": 0.05279117849758787,
+     "match": false
+    },
+    {
+     "label": "No dream or vision time",
+     "id": "TMP_ORD_011",
+     "doc": 1.0,
+     "source_mean": 0.9252879220395708,
+     "others_mean": 0.8364381079910205,
+     "match": true
+    },
+    {
+     "label": "Uncanny setting mood",
+     "id": "SET_ATM_004",
+     "doc": 0.0,
+     "source_mean": 0.4753791609218042,
+     "others_mean": 0.6230984472294475,
+     "match": true
+    }
+   ]
+  },
+  "gpt": {
+   "matches": 2,
+   "of": 5,
+   "rows": [
+    {
+     "label": "Gossip and rumor",
+     "id": "SOC_REL_012",
+     "doc": 0.0,
+     "source_mean": 0.635952404366211,
+     "others_mean": 0.3906764132169527,
+     "match": false
+    },
+    {
+     "label": "Narrator's temporal distance",
+     "id": "TMP_DUR_012",
+     "doc": 3.0,
+     "source_mean": 1.3218219708246501,
+     "others_mean": 1.112924035808571,
+     "match": true
+    },
+    {
+     "label": "Subverts expectations",
+     "id": "REV_SUS_005",
+     "doc": 1.0,
+     "source_mean": 0.18693427784336875,
+     "others_mean": 0.2865049040847678,
+     "match": false
+    },
+    {
+     "label": "No iterative narration",
+     "id": "TMP_DUR_006",
+     "doc": 0.0,
+     "source_mean": 0.07463860753269741,
+     "others_mean": 0.20920798708203694,
+     "match": true
+    },
+    {
+     "label": "Ambiguous reconciliation",
+     "id": "SOC_DYN_021",
+     "doc": 0.0,
+     "source_mean": 0.3978367748279253,
+     "others_mean": 0.252817400898416,
+     "match": false
+    }
+   ]
+  },
+  "gemini": {
+   "matches": 1,
+   "of": 5,
+   "rows": [
+    {
+     "label": "Social network expands",
+     "id": "SOC_DYN_008",
+     "doc": 1.0,
+     "source_mean": 0.30591943267999605,
+     "others_mean": 0.3920313546303226,
+     "match": false
+    },
+    {
+     "label": "Mostly direct speech",
+     "id": "PER_DIA_005",
+     "doc": 0.0,
+     "source_mean": 0.9171591804570528,
+     "others_mean": 0.8258248793460061,
+     "match": false
+    },
+    {
+     "label": "Siege or ordeal schema",
+     "id": "EVT_SCH_010",
+     "doc": 0.0,
+     "source_mean": 0.4918791219608229,
+     "others_mean": 0.36016473230999624,
+     "match": false
+    },
+    {
+     "label": "Lead has a personal name",
+     "id": "AGENT_ID_005",
+     "doc": 0.0,
+     "source_mean": 0.8509695836204351,
+     "others_mean": 0.7680905511811024,
+     "match": false
+    },
+    {
+     "label": "Frequent flashbacks",
+     "id": "TMP_ORD_001",
+     "doc": 0.0,
+     "source_mean": 0.16003937007874017,
+     "others_mean": 0.2572503002500443,
+     "match": true
+    }
+   ]
+  },
+  "deepseek": {
+   "matches": 1,
+   "of": 5,
+   "rows": [
+    {
+     "label": "Narrator presence",
+     "id": "PER_FOC_008",
+     "doc": 5.0,
+     "source_mean": 2.6401455546813533,
+     "others_mean": 2.8639721089641315,
+     "match": false
+    },
+    {
+     "label": "Emotion through behavior",
+     "id": "AGENT_EMO_009",
+     "doc": 1.0,
+     "source_mean": 0.07780072784498869,
+     "others_mean": 0.16045128770575726,
+     "match": false
+    },
+    {
+     "label": "Plot vs atmosphere orientation",
+     "id": "SIT_GEN_006",
+     "doc": 0.0,
+     "source_mean": 2.9742354213787,
+     "others_mean": 3.130433926214816,
+     "match": true
+    },
+    {
+     "label": "Backstory evenly interleaved",
+     "id": "TMP_ORD_005",
+     "doc": 1.0,
+     "source_mean": 0.5758678336119579,
+     "others_mean": 0.7133686469881654,
+     "match": false
+    },
+    {
+     "label": "Embedded storytelling",
+     "id": "SIT_MET_006",
+     "doc": 3.0,
+     "source_mean": 1.2801652079850525,
+     "others_mean": 1.404991234808643,
+     "match": false
+    }
+   ]
+  },
+  "kimi": {
+   "matches": 3,
+   "of": 3,
+   "rows": [
+    {
+     "label": "Lead introduced in action",
+     "id": "AGENT_ATTR_001",
+     "doc": 1.0,
+     "source_mean": 0.446126622099882,
+     "others_mean": 0.311746869339214,
+     "match": true
+    },
+    {
+     "label": "Opens in medias res",
+     "id": "PLT_STR_002",
+     "doc": 1.0,
+     "source_mean": 0.3021929393254007,
+     "others_mean": 0.2032926997380807,
+     "match": true
+    },
+    {
+     "label": "No explicit trait labels",
+     "id": "AGENT_ATTR_004",
+     "doc": 1.0,
+     "source_mean": 0.4105387337790012,
+     "others_mean": 0.29444313169502206,
+     "match": true
+    }
+   ]
+  }
+ },
+ "doc": {
+  "title": "Your Startup Isn't Slow. It's Blind.",
+  "description": "Good engineers miss obvious things, and the misses quietly slow the roadmap. The psychology of inattentional blindness, a decade of case files, and the two-person structure that catches what one pair of eyes can't.",
+  "source": "https://aasimsani.net/blog/inattentional-blindness/",
+  "words": 5687,
+  "genre": "nonfiction"
+ },
+ "coverage": {
+  "answered": 304,
+  "total": 304,
+  "missing": [],
+  "by_dimension": {
+   "agents": 54,
+   "social_networks": 39,
+   "events": 26,
+   "plot": 28,
+   "setting": 27,
+   "temporal_structure": 24,
+   "revelation": 25,
+   "perspective": 17,
+   "situatedness": 25,
+   "style": 39
+  }
+ },
+ "features": {
+  "AGENT_ID_001": {
+   "name": "Scope of named human agents",
+   "dimension": "agents",
+   "question": "How many distinct named human characters (with proper names) appear in the narrative, excluding purely collective labels like 'the villagers'?",
+   "value": "7+"
+  },
+  "AGENT_ID_004": {
+   "name": "Types of non-human or collective agents",
+   "dimension": "agents",
+   "question": "Which kinds of non-human or collective entities are treated as agents (given actions, motives, or mental states)?",
+   "value": [
+    "AI or digital systems",
+    "institutions/personified organizations (e.g., 'the Consortium', 'the Church')",
+    "collective human groups as a single agent (e.g., 'the villagers', 'the Bigwigs')"
+   ]
+  },
+  "AGENT_ID_005": {
+   "name": "Naming practice for the central character",
+   "dimension": "agents",
+   "question": "How is the central character primarily identified in the narration?",
+   "value": "unnamed but specific 'I/he/she' narrator"
+  },
+  "AGENT_ID_007": {
+   "name": "Opacity of central character at introduction",
+   "dimension": "agents",
+   "question": "How transparent or mysterious is the central character's identity and role at the moment they are first introduced?",
+   "value": "transparent (name, role, and situation given immediately)"
+  },
+  "AGENT_ID_002": {
+   "name": "Secondary character density",
+   "dimension": "agents",
+   "question": "How many distinct secondary/supporting characters (beyond the major cast) appear in the story?",
+   "value": "many (8 or more)"
+  },
+  "AGENT_ID_003": {
+   "name": "Proportion of named vs. unnamed characters",
+   "dimension": "agents",
+   "question": "Overall, how are characters referred to: mostly by proper names, by role/descriptors, or a mix?",
+   "value": "only major characters have proper names; most minor figures are role-descriptors"
+  },
+  "AGENT_ROLE_001": {
+   "name": "Primary functional role of the central character",
+   "dimension": "agents",
+   "question": "Functionally, what role does the central character play in the story's action?",
+   "value": "observer/witness whose main role is to watch and report on others"
+  },
+  "AGENT_ROLE_002": {
+   "name": "Nature of principal antagonistic force",
+   "dimension": "agents",
+   "question": "What kinds of forces serve as the main opposition or obstacle to the central character(s)?",
+   "value": [
+    "internal psyche/mental state of the character",
+    "institution or system (church, corporation, legal regime)"
+   ]
+  },
+  "AGENT_ROLE_003": {
+   "name": "Plot agency level of the central character",
+   "dimension": "agents",
+   "question": "To what extent does the central character initiate and control key events, rather than mainly reacting to them?",
+   "value": "mixed"
+  },
+  "AGENT_ROLE_004": {
+   "name": "Use of collective human groups as agents",
+   "dimension": "agents",
+   "question": "Does the narrative treat any collective human group (e.g., 'the villagers', 'the Bigwigs', 'the kids') as a single agent with group-level intentions or feelings?",
+   "value": "yes"
+  },
+  "AGENT_ROLE_005": {
+   "name": "Emphasis on social network versus solitude",
+   "dimension": "agents",
+   "question": "How much of the story's attention is on the central character's interactions within a broader social network versus their solitary experience?",
+   "value": "high (ensemble-heavy)"
+  },
+  "AGENT_ROLE_006": {
+   "name": "Functions of secondary characters",
+   "dimension": "agents",
+   "question": "What main functions do secondary characters serve relative to the central character?",
+   "value": [
+    "mirrors or contrasts that highlight aspects of the central character",
+    "independent subplots or mini-arcs of their own"
+   ]
+  },
+  "AGENT_ROLE_008": {
+   "name": "Presence of a frame narrator distinct from main actors",
+   "dimension": "agents",
+   "question": "Is there a frame narrator whose primary role is to introduce, recount, or comment on another character's story, and who is distinct from the central acted-out protagonist?",
+   "value": "yes"
+  },
+  "AGENT_ROLE_009": {
+   "name": "Primary epistemic agent (who interprets the story's mysteries)",
+   "dimension": "agents",
+   "question": "Who primarily discovers, interprets, or explains key information, puzzles, or moral meanings within the narrative?",
+   "value": "external narrator/authorial commentary"
+  },
+  "AGENT_ATTR_001": {
+   "name": "Dominant mode of introducing the central character",
+   "dimension": "agents",
+   "question": "In the first substantial appearance of the central character, what narrative device is primarily used to introduce them?",
+   "value": "in-action event (we see them doing something significant)"
+  },
+  "AGENT_ATTR_002": {
+   "name": "Richness of physical description for the central character",
+   "dimension": "agents",
+   "question": "How detailed is the physical description of the central character across the narrative?",
+   "value": "none/negligible"
+  },
+  "AGENT_ATTR_003": {
+   "name": "Social identity anchors for the central character",
+   "dimension": "agents",
+   "question": "Which kinds of social identity markers are used to situate the central character?",
+   "value": [
+    "occupation or specific skill (e.g., detective, physicist, wrestler)"
+   ]
+  },
+  "AGENT_ATTR_004": {
+   "name": "Explicit trait labeling",
+   "dimension": "agents",
+   "question": "Does the narration explicitly ascribe stable personality traits to the central character (e.g., 'she was shy and stubborn') rather than only showing them through behaviour?",
+   "value": "no"
+  },
+  "AGENT_ATTR_005": {
+   "name": "Primary technique for rendering inner life",
+   "dimension": "agents",
+   "question": "What is the primary narrative technique for representing the central character's inner thoughts and feelings?",
+   "value": "first-person direct reporting of thoughts ('I thought...')"
+  },
+  "AGENT_ATTR_006": {
+   "name": "Psychological depth scale for central character",
+   "dimension": "agents",
+   "question": "On a 1–5 scale, how psychologically complex is the central character (considering contradictions, backstory, evolving self-understanding)?",
+   "value": 2
+  },
+  "AGENT_ATTR_009": {
+   "name": "Closure of central character's psychological arc",
+   "dimension": "agents",
+   "question": "By the end, does the narrative present the central character's internal trajectory as having reached a clear resting point (even if tragic), rather than halting mid-crisis?",
+   "value": "yes"
+  },
+  "AGENT_ATTR_008": {
+   "name": "Staggered vs. batch introduction of core cast",
+   "dimension": "agents",
+   "question": "Are core characters introduced gradually over time or in an early exposition cluster?",
+   "value": "staggered introduction across the story"
+  },
+  "AGENT_EMO_009": {
+   "name": "Dominant mode of emotional expression",
+   "dimension": "agents",
+   "question": "How are characters' emotions most commonly conveyed?",
+   "value": "behavioral_cues_and_action_only"
+  },
+  "AGENT_EMO_012": {
+   "name": "Preferred cues for conveying emotional state",
+   "dimension": "agents",
+   "question": "Which textual cues are most commonly used to convey what characters are feeling?",
+   "value": [
+    "action choices and behavior (e.g., slamming doors, withdrawing, calling someone)",
+    "dialogue content and tone (what and how characters speak)"
+   ]
+  },
+  "AGENT_MOT_003": {
+   "name": "Dominant sources of motivation",
+   "dimension": "agents",
+   "question": "Which sources most strongly drive the central character's actions?",
+   "value": [
+    "ethical or ideological principles",
+    "personal desire or ambition"
+   ]
+  },
+  "AGENT_MOT_004": {
+   "name": "Evolution of motivations over time",
+   "dimension": "agents",
+   "question": "Does the central character's primary motivation clearly change or develop over the course of the narrative?",
+   "value": "no"
+  },
+  "AGENT_MOT_011": {
+   "name": "Explicitness of character motivations",
+   "dimension": "agents",
+   "question": "How explicitly are characters' motivations stated in the narration or dialogue?",
+   "value": "frequently_spelled_out_in_dialogue_or_narration"
+  },
+  "AGENT_MOT_012": {
+   "name": "Typical motivation domains for major characters",
+   "dimension": "agents",
+   "question": "Which motivation domains most frequently drive major characters' actions?",
+   "value": [
+    "curiosity_or_epistemic_drive",
+    "ideological_or_moral_commitments",
+    "ambition_status_or_power"
+   ]
+  },
+  "AGENT_MOT_014": {
+   "name": "Complexity of protagonist motivation",
+   "dimension": "agents",
+   "question": "How complex are the protagonist's motives across the story?",
+   "value": "single, relatively stable goal or desire dominates"
+  },
+  "AGENT_MOT_016": {
+   "name": "Dominant type of protagonist change",
+   "dimension": "agents",
+   "question": "If there is an internal character arc, what kind of change is most prominent?",
+   "value": "no substantial change / static character"
+  },
+  "AGENT_TRP_001": {
+   "name": "Explicit use of trope or archetype labels",
+   "dimension": "agents",
+   "question": "Does the narration explicitly refer to characters using trope or archetype labels (e.g., 'paladin', 'final girl', 'mentor', 'dragonish tycoon'), rather than only implying them?",
+   "value": "no"
+  },
+  "AGENT_TRP_002": {
+   "name": "Archetypal register of the central character",
+   "dimension": "agents",
+   "question": "In terms of how they are constructed, what register best describes the central character?",
+   "value": "mostly mimetic/realist individual (everyday realism)"
+  },
+  "AGENT_TRP_003": {
+   "name": "Subversion or reinforcement of archetype",
+   "dimension": "agents",
+   "question": "Relative to the expectations of the archetype they evoke, does the story primarily reinforce, complicate, or subvert the central character's type?",
+   "value": "straightforward reinforcement of familiar archetype"
+  },
+  "AGENT_TRP_005": {
+   "name": "Degree of personifying institutions or systems as characters",
+   "dimension": "agents",
+   "question": "To what extent does the narrative treat institutions or large-scale systems (e.g., the Church, the Consortium, the law, the land) as if they were characters with motives and agency?",
+   "value": "occasionally personified"
+  },
+  "AGENT_TRP_014": {
+   "name": "Stance toward genre archetypes",
+   "dimension": "agents",
+   "question": "Does the storyworld tend to play genre archetypes straight, mix them with subversions, or mostly undermine them?",
+   "value": "mostly_plays_archetypes_straight"
+  },
+  "AGENT_ROLE_015": {
+   "name": "Configuration of primary plot-driving agents",
+   "dimension": "agents",
+   "question": "What is the typical configuration of the agents who primarily drive the plot?",
+   "value": "single_central_protagonist"
+  },
+  "AGENT_ROLE_016": {
+   "name": "Agency of secondary characters",
+   "dimension": "agents",
+   "question": "How much independent agency do secondary/supporting characters have in influencing major plot developments?",
+   "value": "moderate_some_independent_initiatives"
+  },
+  "AGENT_ROLE_017": {
+   "name": "Nature of antagonistic force",
+   "dimension": "agents",
+   "question": "What kind of antagonistic force most often opposes the protagonist?",
+   "value": "impersonal_force_or_collective_antagonist"
+  },
+  "AGENT_ROLE_018": {
+   "name": "Complexity of modeled social network",
+   "dimension": "agents",
+   "question": "How complex is the social network of relationships modeled between characters?",
+   "value": "moderate_web_of_family_friends_colleagues"
+  },
+  "AGENT_ATTR_019": {
+   "name": "Intergenerational relationships as core engine",
+   "dimension": "agents",
+   "question": "Do intergenerational relationships (parent–child, grandparent–grandchild, mentor–protégé across age gaps) consistently serve as core engines of character conflict and change?",
+   "value": "no"
+  },
+  "AGENT_ATTR_021": {
+   "name": "Dominant trajectories of main character change",
+   "dimension": "agents",
+   "question": "Which trajectories of change most commonly describe the main character's arc?",
+   "value": [
+    "moral_learning_or_increased_empathy"
+   ]
+  },
+  "AGENT_ATTR_024": {
+   "name": "Density of figurative language in character depiction",
+   "dimension": "agents",
+   "question": "On a 1–5 scale, how dense is the use of figurative language (metaphors, similes, symbolic images) specifically in describing characters and their inner states?",
+   "value": 2
+  },
+  "AGENT_ID_022": {
+   "name": "Presence of meta- or non-diegetic agents",
+   "dimension": "agents",
+   "question": "Do stories feature meta- or non-diegetic agents such as AI assistants, narrators, or conceptual entities that openly comment on their own fictionality or on the storytelling process?",
+   "value": "no"
+  },
+  "AGENT_ATTR_010": {
+   "name": "Dominant technique for rendering interiority",
+   "dimension": "agents",
+   "question": "What is the main stylistic technique used to convey characters' inner life?",
+   "value": "first-person narration (the protagonist narrates their own thoughts directly)"
+  },
+  "AGENT_ID_024": {
+   "name": "Number of distinct internal POVs",
+   "dimension": "agents",
+   "question": "How many different characters' inner thoughts or feelings does the narration directly enter (with interiority, not just reported speech)?",
+   "value": "one POV character"
+  },
+  "AGENT_TRP_018": {
+   "name": "Reliance on genre archetypes for main characters",
+   "dimension": "agents",
+   "question": "To what degree do the main characters conform strongly to recognizable genre archetypes (e.g., hardboiled detective, chosen one, femme fatale) without substantial subversion?",
+   "value": "low: protagonists are idiosyncratic and resist clear genre archetypes"
+  },
+  "AGENT_ROLE_019": {
+   "name": "Primary locus of plot-driving agency",
+   "dimension": "agents",
+   "question": "Where does most plot-driving agency reside: in a single human, multiple humans, or in non-human/systemic forces?",
+   "value": "balanced mix of human and non-human agencies"
+  },
+  "AGENT_ROLE_020": {
+   "name": "Protagonist initiative vs. reactivity",
+   "dimension": "agents",
+   "question": "Is the protagonist mostly initiating key actions or mostly reacting to events imposed by others/forces?",
+   "value": "mostly initiates key actions and decisions"
+  },
+  "AGENT_ID_023": {
+   "name": "Prominence of collectives as agents",
+   "dimension": "agents",
+   "question": "Are collective entities (e.g., 'the villagers', 'the Church', 'the Consortium') treated as major actors in the story, beyond background mention?",
+   "value": "present but background (collectives mentioned but rarely act as unified agents)"
+  },
+  "AGENT_ROLE_021": {
+   "name": "Social network richness around the protagonist",
+   "dimension": "agents",
+   "question": "How rich and varied is the protagonist's social network as portrayed in the story?",
+   "value": "dense: many distinct recurring relationships across family, peers, institutions (6 or more)"
+  },
+  "AGENT_EMO_001": {
+   "name": "Frequency of explicit emotion naming",
+   "dimension": "agents",
+   "question": "How often does the narration explicitly name the central character's emotions (e.g., 'she was afraid', 'he felt ashamed')?",
+   "value": "rare/never"
+  },
+  "AGENT_EMO_002": {
+   "name": "Modes of conveying the central character's emotions",
+   "dimension": "agents",
+   "question": "Through which modes are the central character's emotions mainly conveyed?",
+   "value": [
+    "actions and choices as emotional indicators",
+    "dialogue content or tone revealing emotion"
+   ]
+  },
+  "AGENT_EMO_003": {
+   "name": "Complexity of emotional arc",
+   "dimension": "agents",
+   "question": "How complex is the central character's emotional journey across the story?",
+   "value": "largely single-tone"
+  },
+  "AGENT_EMO_004": {
+   "name": "Presence of explicit emotional self-reflection",
+   "dimension": "agents",
+   "question": "Does the central character explicitly reflect on or analyze their own emotional state (e.g., 'I realized I was jealous', 'she wondered why she felt so calm')?",
+   "value": "no"
+  },
+  "SOC_STR_001": {
+   "name": "Size of Social Network",
+   "dimension": "social_networks",
+   "question": "How many socially significant characters or entities (including key institutions treated as characters) does the story develop?",
+   "value": "ensemble_13_or_more"
+  },
+  "SOC_STR_010": {
+   "name": "Individualization of Community",
+   "dimension": "social_networks",
+   "question": "How are broader communities (villages, crowds, congregations, online publics) represented socially?",
+   "value": "mix_of_named_individuals_and_collective_masses"
+  },
+  "SOC_STR_017": {
+   "name": "Dyadic vs Group Scene Emphasis",
+   "dimension": "social_networks",
+   "question": "To what extent do key social interactions occur in intimate dyads versus larger group scenes?",
+   "value": 3
+  },
+  "SOC_STR_002": {
+   "name": "Network Density of Side-to-Side Ties",
+   "dimension": "social_networks",
+   "question": "How densely connected are characters to one another beyond a single central figure?",
+   "value": "hub_and_spoke"
+  },
+  "SOC_STR_003": {
+   "name": "Institutions as Social Actors",
+   "dimension": "social_networks",
+   "question": "Do institutions or collectives (e.g., churches, governments, corporations, mobs, species, AIs) function as named social actors with relationships to characters?",
+   "value": "yes: at least one institution/collective is personified as having ties, goals, or conflicts"
+  },
+  "SOC_STR_004": {
+   "name": "Community Salience",
+   "dimension": "social_networks",
+   "question": "How salient is the broader community beyond the central characters?",
+   "value": "active secondary agent: community exerts pressure, offers help, or significantly shapes outcomes"
+  },
+  "SOC_STR_005": {
+   "name": "Cross-Boundary Relationships",
+   "dimension": "social_networks",
+   "question": "Are there significant relationships that cross strong social boundaries (class, ethnicity, species, institution, ideology)?",
+   "value": "yes: at least one central relationship bridges clearly marked social boundaries"
+  },
+  "SOC_REL_004": {
+   "name": "Explicit Enumeration vs Enacted Interaction",
+   "dimension": "social_networks",
+   "question": "Are relationships mainly described through list-like summaries and labels, or through dramatized scene interactions?",
+   "value": "predominantly_enumerated_or_summarized"
+  },
+  "SOC_REL_013": {
+   "name": "Diversity of Communication Channels",
+   "dimension": "social_networks",
+   "question": "Through which channels do socially important communications between characters occur?",
+   "value": [
+    "face_to_face_dialogue",
+    "digital_or_broadcast_media",
+    "letters_notes_or_diaries"
+   ]
+  },
+  "SOC_REL_016": {
+   "name": "Reliance on Relationship Labels vs Inference",
+   "dimension": "social_networks",
+   "question": "Does the text explicitly label relationship types (e.g., 'uncle', 'boss', 'best friend'), or are they mostly inferred from behavior?",
+   "value": "mostly_labeled_by_role_or_kin_term"
+  },
+  "SOC_REL_005": {
+   "name": "Depth of Relational History Provided",
+   "dimension": "social_networks",
+   "question": "How much shared history between key characters is explicitly provided?",
+   "value": "brief_glimpses"
+  },
+  "SOC_REL_006": {
+   "name": "Centrality of Non-Human or Technological Relationships",
+   "dimension": "social_networks",
+   "question": "How central are relationships between humans and non-human entities (ships, AIs, gods, monsters, magical artifacts) to the social world?",
+   "value": "important_but_not_central"
+  },
+  "SOC_REL_014": {
+   "name": "Ontological Layers of Social Relations",
+   "dimension": "social_networks",
+   "question": "Beyond ordinary human-to-human ties, what other ontological layers of relationship does the story include?",
+   "value": [
+    "human_to_AI_or_software_systems",
+    "explicit_meta_relationship_to_narrator_reader_or_story_system"
+   ]
+  },
+  "SOC_REL_007": {
+   "name": "Range of Relationship Types Present",
+   "dimension": "social_networks",
+   "question": "Which distinct types of social relationships are meaningfully present in the story?",
+   "value": [
+    "professional_or_economic",
+    "friendship_or_peer",
+    "mentorship_or_teaching"
+   ]
+  },
+  "SOC_REL_009": {
+   "name": "Prominence of Non-Human or Institutional Relationship Partners",
+   "dimension": "social_networks",
+   "question": "To what extent are non-human entities (e.g., AI, gods, ships, land, corporations) treated as full relationship partners for characters?",
+   "value": "peripheral_flavor"
+  },
+  "SOC_REL_008": {
+   "name": "Show vs Tell in Relationship Construction",
+   "dimension": "social_networks",
+   "question": "To what extent are key relationships established through dramatized interaction versus explicit exposition?",
+   "value": 2
+  },
+  "SOC_REL_010": {
+   "name": "Network Description Style",
+   "dimension": "social_networks",
+   "question": "How explicitly does the narration describe the social network (who is related to whom and how)?",
+   "value": "analytic-enumerative: relationships are explicitly labeled or listed (e.g., 'X is Y's mentor and Z's cousin')"
+  },
+  "SOC_DYN_010": {
+   "name": "Dominant Power Structure Form",
+   "dimension": "social_networks",
+   "question": "What kind of power structure most strongly shapes the social world of the story?",
+   "value": "shifting_or_contested"
+  },
+  "SOC_DYN_012": {
+   "name": "Centrality of Abusive or Manipulative Asymmetric Ties",
+   "dimension": "social_networks",
+   "question": "Is abuse, exploitation, or manipulation within an unequal relationship one of the central engines of the narrative?",
+   "value": "no"
+  },
+  "SOC_PWR_015": {
+   "name": "Attitude Toward Authority Structures",
+   "dimension": "social_networks",
+   "question": "What overall stance does the narrative take toward prevailing authorities or hierarchies (political, religious, corporate, familial)?",
+   "value": "ambivalent/mixed: authority has both protective and harmful aspects; critique and respect coexist"
+  },
+  "SOC_PWR_016": {
+   "name": "Presence of Broker/Bridge Characters",
+   "dimension": "social_networks",
+   "question": "Is there at least one character whose primary narrative function is to mediate between otherwise separate groups, classes, or worlds?",
+   "value": "yes: a distinct mediator (translator, negotiator, go-between, anchor, emissary) stands between groups"
+  },
+  "SOC_DYN_011": {
+   "name": "Central Relationship Trajectory",
+   "dimension": "social_networks",
+   "question": "What best describes the main trajectory of the most central relationship or small cluster of relationships?",
+   "value": "formation: a new bond is created or strangers become tied"
+  },
+  "SOC_DYN_013": {
+   "name": "Primary Trajectory of Central Relationship(s)",
+   "dimension": "social_networks",
+   "question": "What is the dominant trajectory of the central relationship or relationships over the course of the story?",
+   "value": "relationship_formation"
+  },
+  "SOC_DYN_014": {
+   "name": "Number of Major Relationship Turning Points",
+   "dimension": "social_networks",
+   "question": "How many distinct major turning points occur in the central relationship arc(s)?",
+   "value": "one"
+  },
+  "SOC_STR_016": {
+   "name": "Salience of Broader Community Beyond Core Characters",
+   "dimension": "social_networks",
+   "question": "How salient is a broader community or social milieu beyond the central characters?",
+   "value": "supporting_minor_roles"
+  },
+  "SOC_STR_018": {
+   "name": "Crowds or Mobs as Coherent Agents",
+   "dimension": "social_networks",
+   "question": "Are crowds, mobs, or large groups personified and treated as coherent social agents within the story?",
+   "value": "no"
+  },
+  "SOC_DYN_019": {
+   "name": "Dominant Interpersonal Conflict Modality",
+   "dimension": "social_networks",
+   "question": "How does interpersonal conflict most often manifest between characters?",
+   "value": "structural_or_institutional_conflict"
+  },
+  "SOC_DYN_020": {
+   "name": "Violence Within Close Relationships",
+   "dimension": "social_networks",
+   "question": "Does physical or severe psychological violence occur within close relationships (family, romantic partners, long-term mentors/guardians)?",
+   "value": "no"
+  },
+  "SOC_DYN_021": {
+   "name": "On-Page Reconciliation or Forgiveness",
+   "dimension": "social_networks",
+   "question": "Is there a depicted moment of reconciliation or forgiveness between previously conflicted parties?",
+   "value": "no_reconciliation"
+  },
+  "SOC_REL_022": {
+   "name": "Primary Channel for Deep Relational Content",
+   "dimension": "social_networks",
+   "question": "Through which channel are the most important emotional truths or shifts between characters primarily conveyed?",
+   "value": "direct_spoken_dialogue"
+  },
+  "SOC_REL_023": {
+   "name": "Presence of Ritualized or Coded Communication",
+   "dimension": "social_networks",
+   "question": "Do characters rely on ritual, formalized scripts, games, or specialized codes to communicate relational meanings?",
+   "value": "yes"
+  },
+  "SOC_REL_024": {
+   "name": "Narrative Frame as Social Interaction",
+   "dimension": "social_networks",
+   "question": "Is the entire story presented as a social interaction between a narrator and an in-world listener (e.g., confession, testimony, letter to someone)?",
+   "value": "yes"
+  },
+  "SOC_COM_017": {
+   "name": "Dominant Channel for Pivotal Interactions",
+   "dimension": "social_networks",
+   "question": "Through what medium do the story's most pivotal relational moments (confessions, betrayals, reconciliations, decisions) primarily occur?",
+   "value": "face-to-face spoken dialogue"
+  },
+  "SOC_COM_018": {
+   "name": "Collective or Choral Voices",
+   "dimension": "social_networks",
+   "question": "Does the narrative employ collective or choral voices (e.g., villagers as 'we', gossip choruses, omniscient summarizing of a crowd's view) as a distinct social perspective?",
+   "value": "no: narration and focalization stay with individuals only"
+  },
+  "SOC_DYN_007": {
+   "name": "Explicitness of Hierarchy and Authority",
+   "dimension": "social_networks",
+   "question": "How overtly does the story mark and use social hierarchies (ranks, chains of command, legal authority) in its relationships?",
+   "value": "informal_or_implied_hierarchies"
+  },
+  "SOC_REL_012": {
+   "name": "Role of Gossip and Rumor",
+   "dimension": "social_networks",
+   "question": "Do gossip, rumor, or reputational narratives function as key mechanisms shaping relationships and outcomes?",
+   "value": "minimal_or_no_gossip"
+  },
+  "SOC_REL_018": {
+   "name": "Power Symmetry in Central Relationship",
+   "dimension": "social_networks",
+   "question": "Is the central relationship in the story characterized by strong power imbalance or relative equality?",
+   "value": "largely_peer_like"
+  },
+  "SOC_DYN_008": {
+   "name": "Protagonist's Social Trajectory",
+   "dimension": "social_networks",
+   "question": "Over the course of the story, does the protagonist's core social world expand, contract, or remain essentially stable?",
+   "value": "network_expands_or_integrates"
+  },
+  "SOC_DYN_009": {
+   "name": "Degree of Relationship Transformation",
+   "dimension": "social_networks",
+   "question": "How many major relationships undergo substantial qualitative change (e.g., enemy to ally, stranger to family, mentor to rival)?",
+   "value": "one_major_transformation"
+  },
+  "EVT_TYP_001": {
+   "name": "Event Density per Text Length",
+   "dimension": "events",
+   "question": "How densely packed with discrete events is the story relative to its length?",
+   "value": 4
+  },
+  "EVT_TYP_006": {
+   "name": "Dominant Focal Level of Events",
+   "dimension": "events",
+   "question": "At what social scale do most important events operate?",
+   "value": "community_or_institutional_scale"
+  },
+  "EVT_TYP_003": {
+   "name": "Local vs Global Event Orientation",
+   "dimension": "events",
+   "question": "Is the event structure primarily organized around discrete dramatized scenes or around broad summarized stretches of story-time?",
+   "value": "summary_based"
+  },
+  "EVT_TYP_004": {
+   "name": "Event-type diversity",
+   "dimension": "events",
+   "question": "How many distinct event modalities (action, social, mental, perceptual, environmental, institutional) does the story employ in a substantive way?",
+   "value": "high_diversity"
+  },
+  "EVT_SCH_007": {
+   "name": "Escalation of stakes domain breadth",
+   "dimension": "events",
+   "question": "Over the course of events, do the stakes remain confined to a single domain, or expand from personal to wider social/cosmic domains?",
+   "value": "expand_from_personal_to_social_or_institutional"
+  },
+  "EVT_TYP_008": {
+   "name": "Event-time coverage of the main arc",
+   "dimension": "events",
+   "question": "What is the primary length of story-world time covered by the main event sequence (excluding brief prologues/epilogues)?",
+   "value": "multiple_years"
+  },
+  "EVT_SCH_004": {
+   "name": "Mode of resolution of the main event chain",
+   "dimension": "events",
+   "question": "How is the central conflict or event chain brought to a close, if at all?",
+   "value": "resolved_through_internal_understanding_or_acceptance"
+  },
+  "EVT_SCH_002": {
+   "name": "Arc Completeness Relative to Implied Plot",
+   "dimension": "events",
+   "question": "How much of the implied full plot does the text actually cover?",
+   "value": "full_arc_to_local_resolution"
+  },
+  "EVT_SCH_003": {
+   "name": "Strength of Event Escalation",
+   "dimension": "events",
+   "question": "How strongly do events escalate in stakes or intensity over the course of the narrative?",
+   "value": 2
+  },
+  "EVT_SCH_006": {
+   "name": "Use of Explicit Frame Narrative",
+   "dimension": "events",
+   "question": "Does the story use an explicit frame (e.g., a narrator in the present recounting past events to an audience)?",
+   "value": "has_explicit_frame_story_or_recounting_context"
+  },
+  "EVT_SCH_008": {
+   "name": "Dominant Event Initiation Source",
+   "dimension": "events",
+   "question": "What primarily triggers new major events across the story?",
+   "value": "institutional_or_task_driven_demands"
+  },
+  "EVT_CAU_001": {
+   "name": "Explicitness of causal links",
+   "dimension": "events",
+   "question": "How explicitly does the narration mark cause-and-effect relations between events?",
+   "value": "predominantly_explicit_causation"
+  },
+  "EVT_CAU_002": {
+   "name": "Continuity of the main causal chain",
+   "dimension": "events",
+   "question": "To what extent does a single, continuous causal chain carry through from inciting incident to ending, versus multiple disjoint or restarting chains?",
+   "value": 3
+  },
+  "EVT_CAU_003": {
+   "name": "Attention to unintended consequences",
+   "dimension": "events",
+   "question": "Does the story foreground downstream, unintended consequences of characters' actions as significant events?",
+   "value": "prominent_unintended_consequences"
+  },
+  "EVT_CAU_004": {
+   "name": "Perceived Determinism of Outcomes",
+   "dimension": "events",
+   "question": "Does the narrative present outcomes as fated/inevitable, contingent, or somewhere in between?",
+   "value": "mixed_fate_and_contingency"
+  },
+  "EVT_CAU_005": {
+   "name": "Primary Agent of Causal Momentum",
+   "dimension": "events",
+   "question": "Whose actions most strongly drive the causal chain of the story?",
+   "value": "system_environment_or_institution_driven"
+  },
+  "EVT_CAU_006": {
+   "name": "Treatment of Alternative or Repeated Event Paths",
+   "dimension": "events",
+   "question": "How does the story handle multiple versions or repetitions of similar events?",
+   "value": "ritual_repetition_of_a_template_event_with_variation"
+  },
+  "EVT_TYP_009": {
+   "name": "Balance of present-time versus flashback events",
+   "dimension": "events",
+   "question": "Relative to the story's discourse time, are most events shown in present progression, in analeptic flashback, or in a balanced alternation?",
+   "value": "mostly_past_or_recollected_events"
+  },
+  "EVT_CAU_008": {
+   "name": "Primary Progression Logic",
+   "dimension": "events",
+   "question": "What is the primary logic by which events are ordered and connected?",
+   "value": "associative_thematic"
+  },
+  "EVT_CAU_018": {
+   "name": "Use of Repetition or Variants as Event Engine",
+   "dimension": "events",
+   "question": "Does the narrative construct multiple alternative or repeated versions of essentially the same core event (e.g., executions, loops, trial iterations) as a structural device?",
+   "value": "yes"
+  },
+  "EVT_CAU_016": {
+   "name": "Temporal Scope of Events",
+   "dimension": "events",
+   "question": "Over what span of story-time do the narrated events mainly extend?",
+   "value": "multi_decade/generational"
+  },
+  "EVT_CAU_017": {
+   "name": "Event Novelty Orientation",
+   "dimension": "events",
+   "question": "On a 1–5 scale, how strongly does the story lean on surprising, schema-breaking events versus familiar, predictable ones (1 = very predictable, 5 = highly surprising)?",
+   "value": 3
+  },
+  "EVT_SCH_010": {
+   "name": "Global Narrative Schema",
+   "dimension": "events",
+   "question": "Which high-level narrative schemas are structurally central to the story?",
+   "value": [
+    "investigation/mystery",
+    "frame_confession/memoir",
+    "trial/test/game"
+   ]
+  },
+  "EVT_SCH_011": {
+   "name": "Structural Completeness of Event Arc",
+   "dimension": "events",
+   "question": "How much of a full dramatic arc (setup–rising action–climax–resolution) does the story actually stage?",
+   "value": "full_arc_with_resolution"
+  },
+  "EVT_SCH_013": {
+   "name": "Tension Escalation Pattern",
+   "dimension": "events",
+   "question": "What overall pattern best describes how stakes and intensity of events evolve across the story?",
+   "value": "episodic_peaks"
+  },
+  "EVT_SCH_014": {
+   "name": "Clear Single Climactic Event",
+   "dimension": "events",
+   "question": "Is there a single, clearly foregrounded climactic event that the narrative unmistakably builds toward?",
+   "value": "no"
+  },
+  "PLT_THM_001": {
+   "name": "Number of Central Themes",
+   "dimension": "plot",
+   "question": "How many distinct central themes does the story develop in a sustained way?",
+   "value": "single_central_theme"
+  },
+  "PLT_THM_004": {
+   "name": "Thematic Domains",
+   "dimension": "plot",
+   "question": "Which thematic domains are centrally explored in the story's plot?",
+   "value": [
+    "technology/science",
+    "social systems/institutions",
+    "identity/selfhood"
+   ]
+  },
+  "PLT_THM_005": {
+   "name": "Thematic Resolution Pattern",
+   "dimension": "plot",
+   "question": "By the end, how are the main thematic tensions treated?",
+   "value": "resolved (tensions largely settled or answered)"
+  },
+  "PLT_THM_006": {
+   "name": "Dominant Narrative Archetype",
+   "dimension": "plot",
+   "question": "Which classic narrative archetype best fits the story's main arc?",
+   "value": "investigation/mystery"
+  },
+  "PLT_THM_007": {
+   "name": "Archetype Blending",
+   "dimension": "plot",
+   "question": "Does the story clearly blend multiple recognizable archetypes?",
+   "value": "yes (two or more archetypes substantially combined)"
+  },
+  "PLT_THM_008": {
+   "name": "Thematic Unity",
+   "dimension": "plot",
+   "question": "To what extent do subplots, set-pieces, and stylistic flourishes serve a central thematic concern?",
+   "value": 5
+  },
+  "PLT_THM_009": {
+   "name": "Integration of Subplots with Theme",
+   "dimension": "plot",
+   "question": "If subplots exist, how directly do they echo or complicate the central theme?",
+   "value": "directly_thematically_parallel"
+  },
+  "PLT_THM_003": {
+   "name": "Abstract vs Concrete Thematic Orientation",
+   "dimension": "plot",
+   "question": "Are the dominant themes primarily about concrete social/material issues, inner psychology, metaphysical/cosmic questions, or a balanced mix?",
+   "value": "balanced_mix"
+  },
+  "PLT_CON_001": {
+   "name": "Primary Conflict Locus",
+   "dimension": "plot",
+   "question": "Is the central conflict primarily internal to a character, external, or equally both?",
+   "value": "balanced_internal_external"
+  },
+  "PLT_CON_004": {
+   "name": "Antagonist Ontology",
+   "dimension": "plot",
+   "question": "What best describes the main opposing force in the story?",
+   "value": "internal_psychological_conflict"
+  },
+  "PLT_CON_007": {
+   "name": "Agency in Resolution",
+   "dimension": "plot",
+   "question": "Is the resolution of the central conflict driven mainly by the protagonist's deliberate choices or by events beyond their control?",
+   "value": "primarily_protagonist_choice"
+  },
+  "PLT_CON_002": {
+   "name": "Core Conflict Types",
+   "dimension": "plot",
+   "question": "Which classic conflict dyads are instantiated as major drivers of the plot?",
+   "value": [
+    "person_vs_self",
+    "person_vs_society",
+    "person_vs_supernatural_or_tech"
+   ]
+  },
+  "PLT_CON_003": {
+   "name": "Stakes Domains at Risk",
+   "dimension": "plot",
+   "question": "Which domains are significantly at stake in the central conflict?",
+   "value": [
+    "social_or_political_order",
+    "identity_or_psychological_integrity"
+   ]
+  },
+  "PLT_STR_001": {
+   "name": "Global Arc Shape",
+   "dimension": "plot",
+   "question": "What overall structural shape does the plot follow?",
+   "value": "episodic_or_serial_adventures"
+  },
+  "PLT_STR_002": {
+   "name": "Narrative Entry Frame",
+   "dimension": "plot",
+   "question": "How does the story enter its timeline with respect to the main events?",
+   "value": "in_medias_res_with_backstory_revealed_later"
+  },
+  "PLT_STR_003": {
+   "name": "Density of Subplots",
+   "dimension": "plot",
+   "question": "How many substantive subplots or secondary arcs interweave with the main plot?",
+   "value": "multiple_interwoven_subplots_or_ensemble_arcs"
+  },
+  "PLT_STR_005": {
+   "name": "Dominant Revelation Pattern",
+   "dimension": "plot",
+   "question": "What is the primary pattern by which new information and surprises are delivered?",
+   "value": "mystery_or_investigation_driven"
+  },
+  "PLT_STR_006": {
+   "name": "Climax Placement",
+   "dimension": "plot",
+   "question": "Where, structurally, does the main climactic moment occur in the story?",
+   "value": "multiple_climactic_peaks"
+  },
+  "PLT_MOR_001": {
+   "name": "Moral/Lesson Explicitness",
+   "dimension": "plot",
+   "question": "How overtly does the story articulate a moral, lesson, or prescriptive takeaway?",
+   "value": "explicit_didactic_moral_or_authorial_comment"
+  },
+  "PLT_MOR_003": {
+   "name": "Ending Closure Type",
+   "dimension": "plot",
+   "question": "What kind of closure does the ending provide for plot and character arcs?",
+   "value": "closed_resolution_plot_and_fates_mostly_settled"
+  },
+  "PLT_MOR_004": {
+   "name": "Protagonist Transformational Trajectory",
+   "dimension": "plot",
+   "question": "How does the primary protagonist change internally over the course of the story?",
+   "value": "no_significant_internal_change"
+  },
+  "PLT_MOR_006": {
+   "name": "Degree of Closure",
+   "dimension": "plot",
+   "question": "On a 1–5 scale, how fully does the ending close down narrative questions and conflicts?",
+   "value": 4
+  },
+  "PLT_MOR_007": {
+   "name": "Post-Climax Denouement Length",
+   "dimension": "plot",
+   "question": "How extended is the narrative after the main climactic event?",
+   "value": "extended (multiple scenes/time jumps of aftermath/epilogue)"
+  },
+  "PLT_MOR_002": {
+   "name": "Moral Polarity Toward Protagonist",
+   "dimension": "plot",
+   "question": "What evaluative stance does the narrative ultimately take toward its central protagonist?",
+   "value": "affirmative_heroic"
+  },
+  "PLT_STR_007": {
+   "name": "Tension Escalation Clarity",
+   "dimension": "plot",
+   "question": "On a 1–5 scale, how clearly does the story build and escalate narrative tension toward one or more climaxes?",
+   "value": 2
+  },
+  "PLT_STR_009": {
+   "name": "Primary Stakes Domain",
+   "dimension": "plot",
+   "question": "What is primarily at stake in the central conflict?",
+   "value": "social_order/community/institutions"
+  },
+  "PLT_STR_010": {
+   "name": "Stakes Breadth",
+   "dimension": "plot",
+   "question": "How broad are the consequences of failure or success in the central conflict?",
+   "value": "local (affects a family, team, or small community)"
+  },
+  "PLT_STR_011": {
+   "name": "Stakes Types Present",
+   "dimension": "plot",
+   "question": "Which types of stakes are meaningfully in play?",
+   "value": [
+    "economic/security",
+    "knowledge/truth/reality_stability",
+    "social_status/reputation"
+   ]
+  },
+  "SET_LOC_005": {
+   "name": "Dominant Spatial Scale",
+   "dimension": "setting",
+   "question": "What is the dominant spatial scale of the story's core action?",
+   "value": "multi_scale_mixed"
+  },
+  "SET_LOC_008": {
+   "name": "Dominant Space Types",
+   "dimension": "setting",
+   "question": "Which types of spaces dominate the story's significant scenes?",
+   "value": [
+    "institutional_or_workplace",
+    "virtual_or_digital"
+   ]
+  },
+  "SET_LOC_009": {
+   "name": "Recurring Symbolic Anchor Settings",
+   "dimension": "setting",
+   "question": "Does the story repeatedly return to one or two key locations that function as symbolic anchors for its themes?",
+   "value": "yes"
+  },
+  "SET_LOC_010": {
+   "name": "Ontological Ambiguity of Place",
+   "dimension": "setting",
+   "question": "How straightforwardly real vs ontologically unstable is the setting presented as being within the story?",
+   "value": "straightforward_mimetic"
+  },
+  "SET_LOC_002": {
+   "name": "Spatial Granularity Level",
+   "dimension": "setting",
+   "question": "How fine-grained is the story's depiction of physical space and geography?",
+   "value": "1_very_low"
+  },
+  "SET_LOC_011": {
+   "name": "Location Variety Scope",
+   "dimension": "setting",
+   "question": "How many distinct physical locales does the story meaningfully inhabit over its course?",
+   "value": "4_multi_regional_or_international"
+  },
+  "SET_LOC_016": {
+   "name": "Ontological Stability of Environment",
+   "dimension": "setting",
+   "question": "Does the setting obey stable, realist physics, or does it feature magical, speculative, or reality-fluid properties?",
+   "value": "realist_stable"
+  },
+  "SET_LOC_018": {
+   "name": "Setting Mobility Pattern",
+   "dimension": "setting",
+   "question": "How does the protagonist's relationship to place evolve structurally: mostly static, a one-way journey, a back-and-forth oscillation, or a return home transformed?",
+   "value": "static_single_hub"
+  },
+  "SET_LOC_003": {
+   "name": "Geospatial Coherence",
+   "dimension": "setting",
+   "question": "How coherently mapped is the story's geography across its locations?",
+   "value": "collage_of_unconnected_locales"
+  },
+  "SET_LOC_004": {
+   "name": "Opening Spatial Grounding",
+   "dimension": "setting",
+   "question": "How clearly does the story's opening ground the reader in a specific physical setting?",
+   "value": "none_or_very_vague"
+  },
+  "SET_LOC_007": {
+   "name": "Spatial Mobility Pattern",
+   "dimension": "setting",
+   "question": "How much does the narrative move between distinct locations?",
+   "value": "multiple_locations_within_one_area"
+  },
+  "SET_LOC_012": {
+   "name": "Built vs Natural Setting Balance",
+   "dimension": "setting",
+   "question": "What is the balance between built (human-made) and natural environments in the story's settings?",
+   "value": "mostly_indoor_built_environments"
+  },
+  "SET_LOC_013": {
+   "name": "Speculative World-Building Depth",
+   "dimension": "setting",
+   "question": "For speculative or non-mimetic settings, how deeply does the story elaborate systemic aspects of its world (technology, social orders, ecologies, metaphysics)?",
+   "value": 2
+  },
+  "SET_LOC_014": {
+   "name": "Environmental and Ecological Emphasis",
+   "dimension": "setting",
+   "question": "To what extent does the story foreground landscape, climate, and ecological processes as part of the setting's logic?",
+   "value": 1
+  },
+  "SET_TIM_015": {
+   "name": "Temporal Setting Specificity",
+   "dimension": "setting",
+   "question": "How specifically is the time period of the story identified or implied?",
+   "value": "contemporary_realistic"
+  },
+  "SET_TIM_016": {
+   "name": "Temporal Scaffolding Complexity",
+   "dimension": "setting",
+   "question": "How complex is the story's handling of time (flashbacks, jumps, parallel timelines)?",
+   "value": 3
+  },
+  "SET_ATM_017": {
+   "name": "Dominant Sensory Modalities",
+   "dimension": "setting",
+   "question": "Which sensory modalities does the story most frequently engage when rendering setting?",
+   "value": [
+    "visual"
+   ]
+  },
+  "SET_ATM_019": {
+   "name": "Setting–Plot Causal Role",
+   "dimension": "setting",
+   "question": "What best describes the relationship between setting and plot causality?",
+   "value": "constraints_and_obstacles"
+  },
+  "SET_ATM_020": {
+   "name": "Atmospheric Construction Techniques",
+   "dimension": "setting",
+   "question": "Which elements does the story most rely on to build atmosphere and mood in its settings?",
+   "value": [
+    "technology_and_media",
+    "architecture_and_objects"
+   ]
+  },
+  "SET_ATM_022": {
+   "name": "Setting as Psychological Mirror",
+   "dimension": "setting",
+   "question": "To what degree does the story use physical environment as a mirror or metaphor for characters' inner states?",
+   "value": 1
+  },
+  "SET_ATM_003": {
+   "name": "Setting Agency Level",
+   "dimension": "setting",
+   "question": "To what extent does the setting itself act as an agentive force affecting the plot?",
+   "value": "provides_constraints_or_opportunities"
+  },
+  "SET_ATM_004": {
+   "name": "Dominant Setting Mood Qualities",
+   "dimension": "setting",
+   "question": "Which mood qualities does the setting most strongly and repeatedly convey?",
+   "value": [
+    "neutral_or_matter_of_fact"
+   ]
+  },
+  "SET_ATM_005": {
+   "name": "Sensory Density",
+   "dimension": "setting",
+   "question": "How dense is the sensory description of the setting across the narrative?",
+   "value": 1
+  },
+  "SET_ATM_013": {
+   "name": "Dominant Environmental Mood",
+   "dimension": "setting",
+   "question": "What overall emotional tone does the setting most consistently evoke?",
+   "value": "mundane_realist"
+  },
+  "SET_LOC_015": {
+   "name": "Predominant Space Types",
+   "dimension": "setting",
+   "question": "Which categories of space (domestic, public, natural, institutional, liminal) are structurally important across the narrative?",
+   "value": [
+    "formal_institutional",
+    "public_urban_or_commercial"
+   ]
+  },
+  "SET_LOC_017": {
+   "name": "Digital or Virtual Spaces as Places",
+   "dimension": "setting",
+   "question": "Do online, simulated, or otherwise non-physical environments function as significant settings?",
+   "value": "yes"
+  },
+  "SET_TIM_002": {
+   "name": "Temporal Anchoring Clarity",
+   "dimension": "setting",
+   "question": "How specifically anchored in time is the narrative?",
+   "value": "multiple_distinct_time_periods_interwoven"
+  },
+  "TMP_DUR_002": {
+   "name": "Narrative Time Compression",
+   "dimension": "temporal_structure",
+   "question": "How compressed is the narrative relative to its story-time span (how much calendar time is covered per page on average)?",
+   "value": 4
+  },
+  "TMP_DUR_004": {
+   "name": "Dominant pacing mode",
+   "dimension": "temporal_structure",
+   "question": "Which pacing mode dominates the narrative?",
+   "value": "montage_or_episode_chain"
+  },
+  "TMP_DUR_006": {
+   "name": "Use of Iterative or Habitual Narration",
+   "dimension": "temporal_structure",
+   "question": "Does the narrative explicitly use iterative or habitual constructions (e.g., 'every Sunday we would...', 'for years she always...') to summarize repeated events?",
+   "value": "yes"
+  },
+  "TMP_DUR_009": {
+   "name": "Density of Explicit Time Markers",
+   "dimension": "temporal_structure",
+   "question": "How frequently does the narrative use explicit temporal markers or transitions such as 'later that night', 'the next morning', 'weeks passed'?",
+   "value": 3
+  },
+  "TMP_DUR_010": {
+   "name": "Typical Inter-Scene Time Jump Magnitude",
+   "dimension": "temporal_structure",
+   "question": "What is the typical magnitude of time that elapses between consecutive scenes or sections?",
+   "value": "months_or_longer_between_scenes"
+  },
+  "TMP_DUR_007": {
+   "name": "Ellipsis frequency category",
+   "dimension": "temporal_structure",
+   "question": "How frequently does the narrative leap over substantial stretches of story time via ellipsis (e.g., 'weeks passed', 'years later') without narrating or closely summarizing intervening action?",
+   "value": "frequent_large_ellipses"
+  },
+  "TMP_DUR_008": {
+   "name": "Precision of temporal anchoring",
+   "dimension": "temporal_structure",
+   "question": "How precise are the explicit temporal markers (dates, times, seasons) used to locate events in time?",
+   "value": "3_relative_day_and_duration_markers"
+  },
+  "TMP_DUR_011": {
+   "name": "Dominant Narrative Tense",
+   "dimension": "temporal_structure",
+   "question": "In what tense is the bulk of the narrative discourse written?",
+   "value": "mixed_or_shifted"
+  },
+  "TMP_DUR_012": {
+   "name": "Narrator's Temporal Distance from Events",
+   "dimension": "temporal_structure",
+   "question": "From what temporal vantage point does the narrator tell the story relative to the events (simultaneous or retrospective)?",
+   "value": "multiple_temporal_vantages_mixed"
+  },
+  "TMP_ORD_001": {
+   "name": "Global Chronological Structure",
+   "dimension": "temporal_structure",
+   "question": "How closely does the order of presented events follow chronological story-time order?",
+   "value": "strongly_non_linear_or_fragmented"
+  },
+  "TMP_ORD_004": {
+   "name": "Depth of Flashback Nesting",
+   "dimension": "temporal_structure",
+   "question": "How deeply are flashbacks nested inside other temporal layers?",
+   "value": "single_level_flashbacks_only"
+  },
+  "TMP_ORD_005": {
+   "name": "Backstory Placement Strategy",
+   "dimension": "temporal_structure",
+   "question": "Where in the narrative are key backstory revelations concentrated?",
+   "value": "evenly_interleaved_throughout"
+  },
+  "TMP_ORD_010": {
+   "name": "Degree of Chronological Discontinuity",
+   "dimension": "temporal_structure",
+   "question": "How often and how sharply does the narrative jump across time in ways that disrupt straightforward chronological flow?",
+   "value": 4
+  },
+  "TMP_ORD_002": {
+   "name": "Anachrony intensity",
+   "dimension": "temporal_structure",
+   "question": "On a 1–5 scale, how heavily does the narrative rely on explicit flashbacks or flash-forwards as structural devices?",
+   "value": 4
+  },
+  "TMP_ORD_007": {
+   "name": "Number of interwoven temporal strands",
+   "dimension": "temporal_structure",
+   "question": "How many distinct temporal strands (e.g., periods or lifelines) are interwoven in the discourse, as opposed to appearing only in isolated flashback blocks?",
+   "value": "three_or_more_strands_braided"
+  },
+  "TMP_ORD_012": {
+   "name": "Explicit time loops or multi-version retellings",
+   "dimension": "temporal_structure",
+   "question": "Does the story explicitly present multiple distinct versions or iterations of essentially the same time interval (e.g., execution morning, restaurant lunch), treated as alternates or loops rather than simple memories?",
+   "value": "yes"
+  },
+  "TMP_ORD_014": {
+   "name": "Ending temporal scope",
+   "dimension": "temporal_structure",
+   "question": "Relative to the main line of events, where in story time does the narrative end?",
+   "value": "ends_at_or_just_after_main_climax_no_forward_jump"
+  },
+  "TMP_ORD_011": {
+   "name": "Dreams/visions as temporal distortion",
+   "dimension": "temporal_structure",
+   "question": "Does the narrative include extended dream or vision sequences that noticeably distort or suspend ordinary time (e.g., timeless realms, deep-time glimpses, compressed life reviews)?",
+   "value": "no_significant_dream_time"
+  },
+  "TMP_ORD_008": {
+   "name": "Temporal Loop or Reset Pattern",
+   "dimension": "temporal_structure",
+   "question": "Does the narrative explicitly reset time to an earlier point (looping the same period), and how is this structured?",
+   "value": [
+    "no_explicit_temporal_loop"
+   ]
+  },
+  "TMP_ORD_009": {
+   "name": "Dominant Narrative Frequency Mode",
+   "dimension": "temporal_structure",
+   "question": "Which narrative frequency mode is dominant in presenting main events (how often events are narrated vs occur)?",
+   "value": "repeating (same_event_retold_multiple_times)"
+  },
+  "TMP_DUR_021": {
+   "name": "Character aging and biographical scope",
+   "dimension": "temporal_structure",
+   "question": "How much of the focal character(s)' life-course does the story explicitly cover?",
+   "value": "single_character_across_multiple_life_stages"
+  },
+  "TMP_DUR_018": {
+   "name": "Use of seasons and cyclical time as structuring devices",
+   "dimension": "temporal_structure",
+   "question": "To what extent does the story use seasons, festivals, or other cyclical temporal markers to structure its progression?",
+   "value": 1
+  },
+  "TMP_DUR_019": {
+   "name": "Prevalence of time-of-day markers",
+   "dimension": "temporal_structure",
+   "question": "How prominently and frequently does the narrative mark times of day (dawn, noon, dusk, midnight, specific hours) to pace scenes?",
+   "value": "2_rare_mentions_of_general_times_of_day"
+  },
+  "TMP_DUR_013": {
+   "name": "Presence of explicit ticking clock or deadline",
+   "dimension": "temporal_structure",
+   "question": "Is there an explicit temporal deadline, countdown, or time-limited window that creates pressure on characters' actions (e.g., execution at 6 a.m., siege before dawn, exam at 9:00)?",
+   "value": "no"
+  },
+  "REV_SUS_001": {
+   "name": "Global Withholding Intensity",
+   "dimension": "revelation",
+   "question": "How strongly does the story withhold crucial contextual or causal information for a substantial portion of its length?",
+   "value": "low"
+  },
+  "REV_SUS_002": {
+   "name": "Visibility of Withholding",
+   "dimension": "revelation",
+   "question": "Is the fact that something is being withheld made explicit to the reader (signposted as a mystery), or is it left implicit?",
+   "value": "framed_as_overt_mystery_or_case"
+  },
+  "REV_SUS_003": {
+   "name": "Resolution of Backward-Looking Mysteries",
+   "dimension": "revelation",
+   "question": "To what extent are the main mysteries about past events or hidden causes eventually answered?",
+   "value": "fully_resolved"
+  },
+  "REV_SUS_004": {
+   "name": "Dominant Suspense Source",
+   "dimension": "revelation",
+   "question": "What is the primary source of suspense in the story?",
+   "value": "ontological_epistemic_threat"
+  },
+  "REV_SUS_007": {
+   "name": "Pre-Threat Character Investment",
+   "dimension": "revelation",
+   "question": "How much does the story build reader investment in threatened character(s) before placing them in major jeopardy?",
+   "value": 2
+  },
+  "REV_SUS_008": {
+   "name": "Mystery Orientation",
+   "dimension": "revelation",
+   "question": "What role does a puzzle or mystery (about past events or hidden causes) play in the story?",
+   "value": "localized_puzzle_only"
+  },
+  "REV_SUS_009": {
+   "name": "Mystery Resolution Closure",
+   "dimension": "revelation",
+   "question": "Is the central mystery or puzzle (if any) fully resolved by the end of the story?",
+   "value": "yes"
+  },
+  "REV_SUS_005": {
+   "name": "Reader Expectation Strategy",
+   "dimension": "revelation",
+   "question": "How does the story generally handle the expectations it sets up for readers about likely outcomes or explanations?",
+   "value": "sets_up_and_subverts_expectations"
+  },
+  "REV_SUR_003": {
+   "name": "Depth of Recontextualization After Surprise",
+   "dimension": "revelation",
+   "question": "How extensively does a key revelation force the reader to reinterpret earlier scenes or character behavior?",
+   "value": 2
+  },
+  "REV_SUR_004": {
+   "name": "Predominant Reader–Character Knowledge Alignment",
+   "dimension": "revelation",
+   "question": "Across key sequences, how does the reader's knowledge typically compare to the focal character's knowledge?",
+   "value": "character_generally_knows_more_mystery_to_reader"
+  },
+  "REV_SUR_005": {
+   "name": "Reader-Superior Knowledge Extent",
+   "dimension": "revelation",
+   "question": "To what extent does the reader consistently know more than key characters (dramatic irony) regarding crucial facts?",
+   "value": "local_short_lived_pockets"
+  },
+  "REV_SUR_006": {
+   "name": "Function of Dramatic Irony",
+   "dimension": "revelation",
+   "question": "When dramatic irony is present, what purposes does it primarily serve?",
+   "value": [
+    "meta_commentary_on_storytelling"
+   ]
+  },
+  "REV_DIS_001": {
+   "name": "Overall Revelation Pacing Pattern",
+   "dimension": "revelation",
+   "question": "How are major pieces of explanatory information (about stakes, backstory, ontology) distributed across the story?",
+   "value": "episodic_or_serial_pulses_of_revelation"
+  },
+  "REV_DIS_002": {
+   "name": "Granularity of Revelations",
+   "dimension": "revelation",
+   "question": "Is the information disclosed mainly through many small clarifications, a few large reveals, or a mix?",
+   "value": "mix_of_small_and_large_reveals"
+  },
+  "REV_DIS_003": {
+   "name": "Use of Nonlinear Framing for Delayed Disclosure",
+   "dimension": "revelation",
+   "question": "To what extent does the story use flashbacks, frame narratives, or time jumps specifically to delay or stage revelations?",
+   "value": 3
+  },
+  "REV_DIS_006": {
+   "name": "Primary Epistemic Engine of Interest",
+   "dimension": "revelation",
+   "question": "What is the main epistemic mode that drives reader engagement with information in this story?",
+   "value": "backward_mystery_what_really_happened"
+  },
+  "REV_DIS_007": {
+   "name": "Dominant Channels of Major Revelations",
+   "dimension": "revelation",
+   "question": "Through which channels are the most important pieces of new information delivered?",
+   "value": [
+    "narrator_exposition_or_summary",
+    "found_documents_media_records"
+   ]
+  },
+  "REV_SUR_007": {
+   "name": "Twist Placement Pattern",
+   "dimension": "revelation",
+   "question": "Where in the story are major twists primarily positioned?",
+   "value": "distributed_multiple_twists"
+  },
+  "REV_SUR_009": {
+   "name": "Twist Foreshadowing Degree",
+   "dimension": "revelation",
+   "question": "How much prior foreshadowing or planting supports the story's major twists?",
+   "value": "moderately_foreshadowed"
+  },
+  "REV_SUR_010": {
+   "name": "Use of Red Herrings",
+   "dimension": "revelation",
+   "question": "Does the story deliberately deploy red herrings—plausible but false leads or explanations—to misdirect reader expectations before revealing the truth?",
+   "value": "yes"
+  },
+  "REV_DIS_012": {
+   "name": "Primary Focus of Withheld Information",
+   "dimension": "revelation",
+   "question": "Which kinds of information are most centrally withheld and later (partly) revealed, if any?",
+   "value": [
+    "causal_past_events_or_backstory"
+   ]
+  },
+  "REV_DIS_014": {
+   "name": "Resolution Explicitness of Core Questions",
+   "dimension": "revelation",
+   "question": "To what degree does the story explicitly answer its central narrative questions by the end?",
+   "value": "clear_and_explicit_answers_to_central_questions"
+  },
+  "REV_DIS_016": {
+   "name": "Information Source Diversity",
+   "dimension": "revelation",
+   "question": "Through which channels does the story introduce significant new information to the reader?",
+   "value": [
+    "narrator_direct_exposition",
+    "documents_or_media_within_story",
+    "frame_narrator_or_later_commentary"
+   ]
+  },
+  "REV_DIS_017": {
+   "name": "Presence of Meta-Revelation",
+   "dimension": "revelation",
+   "question": "Does the story include any revelation about its own narrative status (e.g., that events are fictional, simulated, archived, or part of an experiment)?",
+   "value": "no"
+  },
+  "REV_DIS_018": {
+   "name": "Character Knowledge Change Arc",
+   "dimension": "revelation",
+   "question": "How strongly does the main viewpoint character's understanding of their situation change due to revelations over the course of the story?",
+   "value": 3
+  },
+  "PER_POV_001": {
+   "name": "Dominant narrative person",
+   "dimension": "perspective",
+   "question": "What is the primary grammatical person used by the main narrator across the story?",
+   "value": "first_person"
+  },
+  "PER_POV_007": {
+   "name": "Embedded documents as narrative voices",
+   "dimension": "perspective",
+   "question": "Does the story incorporate letters, logs, transcripts, articles, or similar documents as significant alternate narrative channels?",
+   "value": "present"
+  },
+  "PER_POV_008": {
+   "name": "Degree of heteroglossia and polyphony",
+   "dimension": "perspective",
+   "question": "How many distinct sociolects, registers, or idiolects does the narrative meaningfully orchestrate?",
+   "value": 3
+  },
+  "PER_POV_009": {
+   "name": "Frequency of direct address to the reader",
+   "dimension": "perspective",
+   "question": "How often does the text directly address the reader ('you') as an addressee outside the story?",
+   "value": "frequent_or_structural"
+  },
+  "PER_POV_003": {
+   "name": "Narrator's diegetic status",
+   "dimension": "perspective",
+   "question": "What is the narrator's relationship to the story world: are they a protagonist, a minor participant, an external observer, or a collective/institutional voice?",
+   "value": "homodiegetic_minor_character"
+  },
+  "PER_FOC_001": {
+   "name": "Depth of interior access to characters",
+   "dimension": "perspective",
+   "question": "How deep into characters' inner life does the non-dialogue narration regularly go?",
+   "value": 2
+  },
+  "PER_FOC_002": {
+   "name": "Breadth of focalization across characters",
+   "dimension": "perspective",
+   "question": "Across the story, how many distinct characters' inner experiences does the narration give direct access to?",
+   "value": "single_focal_character"
+  },
+  "PER_FOC_003": {
+   "name": "Narrative distance (closeness of narrative voice to focalizer)",
+   "dimension": "perspective",
+   "question": "On a 1–5 scale, how close is the narrating voice to the focalizing consciousness in tone and access?",
+   "value": 5
+  },
+  "PER_FOC_005": {
+   "name": "Intensity of free indirect discourse",
+   "dimension": "perspective",
+   "question": "To what extent does the narration rely on free indirect discourse (especially in third person) to convey character consciousness?",
+   "value": 0
+  },
+  "PER_FOC_007": {
+   "name": "Narrator reliability",
+   "dimension": "perspective",
+   "question": "How is the narrator's reliability presented?",
+   "value": "reliable_or_neutral_reporter"
+  },
+  "PER_FOC_008": {
+   "name": "Narrator presence/visibility",
+   "dimension": "perspective",
+   "question": "How visible is the narrator as a distinct speaking presence (with opinions, personality, or direct address)?",
+   "value": 5
+  },
+  "PER_FOC_009": {
+   "name": "Degree of explicit evaluative or moral commentary",
+   "dimension": "perspective",
+   "question": "How frequently does the narrative voice supply explicit moral, ethical, or evaluative commentary on characters and events?",
+   "value": 4
+  },
+  "PER_DIA_001": {
+   "name": "Dialogue-to-narration proportion",
+   "dimension": "perspective",
+   "question": "Roughly what proportion of the text consists of direct dialogue (quoted speech) versus narration and description?",
+   "value": 2
+  },
+  "PER_DIA_002": {
+   "name": "Dialogue tagging style",
+   "dimension": "perspective",
+   "question": "How are speakers identified and managed in dialogue passages?",
+   "value": "standard_speech_tags_and_action_beats"
+  },
+  "PER_DIA_003": {
+   "name": "Primary functions of dialogue",
+   "dimension": "perspective",
+   "question": "What main functions does dialogue serve in the story?",
+   "value": [
+    "philosophical_or_thematic_debate",
+    "advance_plot_or_deliver_crucial_information"
+   ]
+  },
+  "PER_DIA_006": {
+   "name": "Use of alternative dialogue-like forms",
+   "dimension": "perspective",
+   "question": "Does the text incorporate dialogue-like communication in alternative formats (such as chat logs, transcripts, forum posts, letters, or reports) that function as conversation?",
+   "value": "yes"
+  },
+  "PER_DIA_005": {
+   "name": "Balance of direct versus indirect speech",
+   "dimension": "perspective",
+   "question": "Does the story mainly present speech as direct quotations, as indirect/reported speech, or mostly summarize conversation?",
+   "value": "mixed_direct_and_indirect_speech"
+  },
+  "SIT_GEN_001": {
+   "name": "Primary Genre Category",
+   "dimension": "situatedness",
+   "question": "What is the story's primary genre classification based on its dominant setting, plot devices, and reader expectations?",
+   "value": "nonfictional_mode_pastiche_or_essayistic"
+  },
+  "SIT_GEN_002": {
+   "name": "Genre Fidelity Mode",
+   "dimension": "situatedness",
+   "question": "How does the story relate to the conventions of its primary genre?",
+   "value": "straight_genre_fulfillment"
+  },
+  "SIT_GEN_003": {
+   "name": "Genre Signal Timing",
+   "dimension": "situatedness",
+   "question": "How early in the story does the text clearly signal its primary genre to the reader?",
+   "value": "immediate (within opening paragraph)"
+  },
+  "SIT_GEN_004": {
+   "name": "Tone Toward Genre Conventions",
+   "dimension": "situatedness",
+   "question": "What is the dominant tonal stance the story takes toward its own genre conventions?",
+   "value": "earnest_sincere"
+  },
+  "SIT_GEN_005": {
+   "name": "Narrated Genre Awareness",
+   "dimension": "situatedness",
+   "question": "To what degree does the narration show explicit awareness of operating within a genre (e.g. by naming tropes or commenting on them)?",
+   "value": "no_explicit_genre_awareness"
+  },
+  "SIT_GEN_006": {
+   "name": "Plot vs Atmosphere Orientation",
+   "dimension": "situatedness",
+   "question": "Is the story's use of genre more driven by plot mechanics or by mood and atmosphere?",
+   "value": "1-Strongly plot-driven"
+  },
+  "SIT_GEN_009": {
+   "name": "Assumed Reader Competence",
+   "dimension": "situatedness",
+   "question": "What level of genre or literary competence does the story assume of its reader?",
+   "value": "General reader (no specialized knowledge assumed)"
+  },
+  "SIT_GEN_010": {
+   "name": "Moral / Philosophical Weighting",
+   "dimension": "situatedness",
+   "question": "Relative to entertainment, how important are moral or philosophical arguments in the story's overall design?",
+   "value": 4
+  },
+  "SIT_MET_004": {
+   "name": "Fourth-Wall Permeability",
+   "dimension": "situatedness",
+   "question": "To what extent does the story break or blur the boundary between story-world and reader?",
+   "value": "4-Consistent or radical fourth-wall violations"
+  },
+  "SIT_MET_006": {
+   "name": "Embedded Storytelling Scenes",
+   "dimension": "situatedness",
+   "question": "Does the story include significant in-world acts of storytelling (characters telling stories, reading letters, viewing media) that shape its meaning?",
+   "value": "3-Extensive (multiple or structurally central embedded narratives/documents)"
+  },
+  "SIT_MET_002": {
+   "name": "Fourth-Wall Breaking",
+   "dimension": "situatedness",
+   "question": "Does the narration or a character directly address the reader or audience as such?",
+   "value": "yes, direct address present"
+  },
+  "SIT_MET_005": {
+   "name": "Ontological Play & Reality Instability",
+   "dimension": "situatedness",
+   "question": "How does the story treat the stability of its fictional reality (e.g., dreams, simulations, nested fictions)?",
+   "value": "stable mimetic reality (no questioning of what is real)"
+  },
+  "SIT_MET_009": {
+   "name": "Attitude Toward Literary Tradition",
+   "dimension": "situatedness",
+   "question": "How does the story position itself emotionally and critically toward the literary or mythic traditions it engages?",
+   "value": "eclectic/agnostic (borrows elements without clear evaluative stance toward the sources)"
+  },
+  "SIT_MET_202": {
+   "name": "Intertextual Strategy Types",
+   "dimension": "situatedness",
+   "question": "What kinds of intertextual engagement with other works or traditions does the story employ?",
+   "value": [
+    "explicit_named_reference_to_specific_texts_or_authors"
+   ]
+  },
+  "SIT_MET_008": {
+   "name": "Reference Explicitness",
+   "dimension": "situatedness",
+   "question": "Are intertextual gestures primarily explicit name-checks or more diffuse, generic echoes?",
+   "value": "Primarily explicit named references (titles, authors, specific works)"
+  },
+  "SIT_MET_012": {
+   "name": "Literary Ambition Signaling",
+   "dimension": "situatedness",
+   "question": "What kind of literary ambition does the story appear to signal in terms of market positioning and aesthetic aim?",
+   "value": "formally experimental/avant-garde (structure or language foregrounded over conventional readability)"
+  },
+  "SIT_MET_102": {
+   "name": "Ending-Level Self-Commentary on Story",
+   "dimension": "situatedness",
+   "question": "Does the ending explicitly comment on the act of storytelling, narrative closure, or the status of this text as a story?",
+   "value": "no"
+  },
+  "SIT_MET_103": {
+   "name": "Embedded Narrative Structures",
+   "dimension": "situatedness",
+   "question": "Does the story incorporate stories-within-the-story, such as framed tales, letters, reports, or other internal texts that characters tell or read?",
+   "value": "multiple_embedded_narratives_or_documents"
+  },
+  "SIT_MET_104": {
+   "name": "Narrator Address Mode",
+   "dimension": "situatedness",
+   "question": "How, if at all, does the narrator address a 'you' in the text?",
+   "value": "direct_address_to_actual_reader"
+  },
+  "SIT_MET_301": {
+   "name": "Perceived Literary Ambition in Prose Style",
+   "dimension": "situatedness",
+   "question": "How marked and 'literary' is the prose style in terms of figurative language, rhythm, and syntactic complexity?",
+   "value": 2
+  },
+  "SIT_MET_302": {
+   "name": "Structural Experimentation Level",
+   "dimension": "situatedness",
+   "question": "How conventional or experimental is the story's overall structural arrangement (timelines, sections, points of view)?",
+   "value": "framed_or_mildly_non_linear"
+  },
+  "SIT_MET_303": {
+   "name": "Thematic Explicitness and Moralizing",
+   "dimension": "situatedness",
+   "question": "How explicitly does the story articulate its themes or morals in the narration or character speech?",
+   "value": 5
+  },
+  "SIT_MET_402": {
+   "name": "Required External Knowledge Level",
+   "dimension": "situatedness",
+   "question": "How much non-everyday external knowledge (historical, theoretical, niche cultural) is required to fully understand the story's stakes or references?",
+   "value": "some_background_helpful_but_not_essential"
+  },
+  "SIT_MET_403": {
+   "name": "Jargon and In-Group Reference Density",
+   "dimension": "situatedness",
+   "question": "How densely does the story use specialized jargon, acronyms, or insider cultural references without explanation?",
+   "value": "moderate_and_mostly_explained"
+  },
+  "SIT_MET_501": {
+   "name": "Narratorial Thematic Commentary Presence",
+   "dimension": "situatedness",
+   "question": "Does the narrator explicitly comment on the story's themes, lessons, or the meaning of events beyond characters' situated perspectives?",
+   "value": "yes"
+  },
+  "STY_FIG_001": {
+   "name": "Figurative Device Density",
+   "dimension": "style",
+   "question": "On a 1–5 scale, how densely does the passage use figurative language such as metaphor, simile, or personification relative to its length?",
+   "value": 2
+  },
+  "STY_FIG_002": {
+   "name": "Dominant Figurative Device Type",
+   "dimension": "style",
+   "question": "Which figurative device type is most frequently used in the passage?",
+   "value": "metaphor_dominant"
+  },
+  "STY_FIG_003": {
+   "name": "Conventional vs fresh figurative language",
+   "dimension": "style",
+   "question": "How original versus conventional are the figurative expressions overall?",
+   "value": "2 - mix_of_cliché_and_some_fresh_images"
+  },
+  "STY_FIG_004": {
+   "name": "Presence of extended conceit",
+   "dimension": "style",
+   "question": "Does the passage develop an extended, multi-step metaphor or conceit sustained over several sentences?",
+   "value": "present"
+  },
+  "STY_FIG_005": {
+   "name": "Recurrent metaphorical motif",
+   "dimension": "style",
+   "question": "Does the passage use a recurring metaphorical motif (e.g., weight, music, machinery) that structures multiple images?",
+   "value": "present"
+  },
+  "STY_FIG_007": {
+   "name": "Overall imageability",
+   "dimension": "style",
+   "question": "How vividly and concretely can a reader visualize or sensorially imagine this passage?",
+   "value": 2
+  },
+  "STY_FIG_009": {
+   "name": "Concrete vs abstract lexis balance",
+   "dimension": "style",
+   "question": "On a 1–5 scale, how much does the passage favor concrete, physical vocabulary versus abstract, conceptual vocabulary?",
+   "value": 3
+  },
+  "STY_CPX_002": {
+   "name": "Predominant Sentence Length Band",
+   "dimension": "style",
+   "question": "What is the predominant sentence length band in this passage (considering independent sentences, not dialogue turn breaks)?",
+   "value": "short_11_20_words"
+  },
+  "STY_CPX_005": {
+   "name": "Dominant Clause-Combining Strategy",
+   "dimension": "style",
+   "question": "How are clauses most often combined in this passage?",
+   "value": "paratactic_coordination_simple_chaining"
+  },
+  "STY_CPX_003": {
+   "name": "Use of Sentence Fragments",
+   "dimension": "style",
+   "question": "Does the passage make noticeable use of non-standard sentence fragments for effect?",
+   "value": "present_and_stylistically_significant"
+  },
+  "STY_CPX_004": {
+   "name": "Parataxis vs Hypotaxis Preference",
+   "dimension": "style",
+   "question": "Is the passage's syntax predominantly paratactic (coordination and simple sequence) or hypotactic (subordination and embedding)?",
+   "value": "mostly_paratactic"
+  },
+  "STY_CPX_006": {
+   "name": "Scene vs Summary Balance (Show vs Tell)",
+   "dimension": "style",
+   "question": "Within the passage, is narration dominated by dramatized scenes (dialogue, action in real time) or by summary and exposition?",
+   "value": "mostly_summary_or_tell"
+  },
+  "STY_TON_001": {
+   "name": "Dominant Tonal Register",
+   "dimension": "style",
+   "question": "What is the dominant tonal register conveyed by the narrative voice in this passage?",
+   "value": "academic_or_analytic"
+  },
+  "STY_TON_002": {
+   "name": "Evaluative Commentary Density",
+   "dimension": "style",
+   "question": "On a 1–5 scale, how often does the narrator explicitly judge, praise, or condemn characters and events rather than describing them neutrally?",
+   "value": 3
+  },
+  "STY_TON_005": {
+   "name": "Voice Markedness",
+   "dimension": "style",
+   "question": "How stylistically marked or idiosyncratic is the narrative voice?",
+   "value": "moderately_marked_distinct_but_not_extreme"
+  },
+  "STY_TON_006": {
+   "name": "Sound Patterning Prominence",
+   "dimension": "style",
+   "question": "How prominent are deliberate sound patterns such as alliteration, assonance, rhyme, or rhythmic repetition in the prose?",
+   "value": "subtle_or_background"
+  },
+  "STY_TON_007": {
+   "name": "Rhythmic Contrast Strategy",
+   "dimension": "style",
+   "question": "Which description best fits the passage's rhythm in terms of alternation between long and short units?",
+   "value": "strong_contrast_between_long_and_short"
+  },
+  "STY_ALL_002": {
+   "name": "Primary Allusion Domain",
+   "dimension": "style",
+   "question": "What is the primary domain from which allusions in this passage are drawn?",
+   "value": "scientific_technical_philosophical"
+  },
+  "STY_ALL_003": {
+   "name": "Allusion Obscurity Level",
+   "dimension": "style",
+   "question": "How specialized or obscure are the allusions used in the passage?",
+   "value": "mixed_common_and_specialist_references"
+  },
+  "STY_ALL_005": {
+   "name": "Meta-Discursive Commentary on Texts",
+   "dimension": "style",
+   "question": "Does the passage include explicit commentary about stories, genres, or the act of writing/reading itself?",
+   "value": "present"
+  },
+  "STY_ALL_006": {
+   "name": "Degree of Genre Pastiche",
+   "dimension": "style",
+   "question": "To what extent does the passage adopt a recognizable genre or authorial style as pastiche?",
+   "value": "none_straight_style_without_pastiche"
+  },
+  "STY_ALL_004": {
+   "name": "Primary Function of Allusion",
+   "dimension": "style",
+   "question": "What is the primary rhetorical function served by the allusions in this passage?",
+   "value": "argument_or_analogy"
+  },
+  "STY_CPX_010": {
+   "name": "Mean sentence length category",
+   "dimension": "style",
+   "question": "What is the approximate average sentence length in this passage?",
+   "value": "medium_12_to_20_words"
+  },
+  "STY_CPX_011": {
+   "name": "Syntactic subordination depth",
+   "dimension": "style",
+   "question": "How complex are the sentences in terms of nested subordinate and relative clauses?",
+   "value": 2
+  },
+  "STY_CPX_012": {
+   "name": "Sentence-structure repertoire",
+   "dimension": "style",
+   "question": "Which structural patterns are used prominently in the sentences? (Select all that apply.)",
+   "value": [
+    "frequent_parallel_or_list-like_structures",
+    "frequent_fragments_or_elliptical_clauses"
+   ]
+  },
+  "STY_CPX_013": {
+   "name": "Parenthetical aside frequency",
+   "dimension": "style",
+   "question": "How often does the narrator insert parenthetical asides (in parentheses, dashes, or commas) that break the main syntactic flow?",
+   "value": "1 - none_or_very_rare"
+  },
+  "STY_ALL_015": {
+   "name": "Lexical register and consistency",
+   "dimension": "style",
+   "question": "What is the predominant lexical register of the passage, and how consistent is it?",
+   "value": "consistently_neutral_conversational_standard"
+  },
+  "STY_ALL_016": {
+   "name": "Latinate vs Anglo-Saxon lexical flavor",
+   "dimension": "style",
+   "question": "On a 1–5 scale, does the passage lean toward short, Anglo-Saxon words or longer, Latinate/learned vocabulary?",
+   "value": 2
+  },
+  "STY_ALL_017": {
+   "name": "Allusion density",
+   "dimension": "style",
+   "question": "How densely does the passage employ explicit allusions to external texts, myths, history, brands, or cultural artifacts?",
+   "value": 4
+  },
+  "STY_ALL_018": {
+   "name": "Allusion domain diversity",
+   "dimension": "style",
+   "question": "What kinds of allusive domains does the passage draw on? (Select all that apply.)",
+   "value": [
+    "scientific_or_technical_disciplines",
+    "historical_or_political",
+    "literary_or_high_cultural",
+    "self_referential_or_meta-textual"
+   ]
+  },
+  "STY_ALL_019": {
+   "name": "Jargon and technical terminology usage",
+   "dimension": "style",
+   "question": "How prominent is domain-specific jargon or technical terminology in the passage?",
+   "value": "3 - frequent_jargon_as_part_of_voice"
+  },
+  "STY_TON_020": {
+   "name": "Evaluative stance intensity",
+   "dimension": "style",
+   "question": "How strongly does the narrative voice overtly judge, praise, or condemn characters and situations?",
+   "value": 3
+  },
+  "STY_TON_021": {
+   "name": "Predominant tonal quality",
+   "dimension": "style",
+   "question": "What is the dominant tonal quality of the passage?",
+   "value": "earnest_or_lyrical"
+  },
+  "STY_TON_023": {
+   "name": "Use of irony and humor",
+   "dimension": "style",
+   "question": "To what extent does the passage employ irony, sarcasm, or humor as a stylistic device?",
+   "value": "2 - occasional_light_humor_or_irony"
+  },
+  "STY_TON_024": {
+   "name": "Rhythmic markedness of prose",
+   "dimension": "style",
+   "question": "How noticeable and patterned is the rhythm of the prose (e.g., through repetition, balanced clauses, cadence)?",
+   "value": 3
+  },
+  "STY_TON_025": {
+   "name": "Sound patterning devices",
+   "dimension": "style",
+   "question": "Which sound patterning devices are salient in this passage? (Select all that apply.)",
+   "value": [
+    "no_conscious_sound_patterning"
+   ]
+  },
+  "STY_TON_027": {
+   "name": "Meta-narrative or self-reflexive commentary",
+   "dimension": "style",
+   "question": "Does the narrative voice explicitly comment on its own storytelling, artificiality, or constraints?",
+   "value": "present"
+  },
+  "STY_TON_028": {
+   "name": "Framing device type",
+   "dimension": "style",
+   "question": "What framing device, if any, structures the passage?",
+   "value": "academic_or_essayistic_analytic_frame"
+  },
+  "STY_TON_029": {
+   "name": "Information density per sentence",
+   "dimension": "style",
+   "question": "How much distinct narrative or conceptual information is packed into each sentence on average?",
+   "value": 3
+  }
+ },
+ "template": {
+  "story": {
+   "agents": {
+    "major_characters": [
+     {
+      "name": "The author-narrator (Aasim Sani)",
+      "role": "Guide and witness; recounts a decade of incidents and argues for a fix",
+      "attributes": [
+       "founder",
+       "COO at Orai",
+       "founding engineer",
+       "standard holder on some problems, technical peer on others"
+      ],
+      "emotion_trajectory": "confident -> candid about own misses -> resolved",
+      "motivation_trajectory": "make the reader feel the blindness -> diagnose it -> prescribe a structure",
+      "trope": "the seasoned practitioner"
+     },
+     {
+      "name": "You (the reader)",
+      "role": "Test subject in the opening diff review; addressed throughout",
+      "attributes": [
+       "engineer",
+       "primed",
+       "under load"
+      ],
+      "emotion_trajectory": "confident -> caught out -> enlisted",
+      "motivation_trajectory": "verify the rename -> recognise the miss -> adopt the triangle",
+      "trope": "the mark in a magic trick"
+     },
+     {
+      "name": "The technical peer / the standard holder",
+      "role": "The two watchers the essay proposes",
+      "attributes": [
+       "second engineer",
+       "PM, ops lead or finance owner"
+      ],
+      "emotion_trajectory": null,
+      "motivation_trajectory": null,
+      "trope": "the second pair of eyes"
+     }
+    ],
+    "supporting_characters": [
+     {
+      "name": "Daniel Simons and Christopher Chabris",
+      "description": "Ran the 1999 gorilla study"
+     },
+     {
+      "name": "Trafton Drew",
+      "description": "Hid a gorilla in CT scans for radiologists"
+     },
+     {
+      "name": "Daniel Kahneman",
+      "description": "Names the 'what you see is all there is' trap"
+     },
+     {
+      "name": "Joy Buolamwini",
+      "description": "Exposed skewed facial-analysis benchmarks"
+     },
+     {
+      "name": "The peer reviewer of the draft",
+      "description": "Argues machines should watch instead"
+     },
+     {
+      "name": "Stephen Bungay",
+      "description": "Supplies the three-gaps model"
+     },
+     {
+      "name": "Engineers, customers, finance, a sales lead, a prospect",
+      "description": "Cast of the eight case files"
+     }
+    ]
+   },
+   "social_network": {
+    "relationships": [
+     "Developer-technical peer: reviewer checks code against intent",
+     "Developer-standard holder: owner of 'done' checks intent against reality",
+     "Author-reader: tester and test subject, then allies",
+     "Author-peer reviewer: friendly disagreement, partially resolved"
+    ]
+   },
+   "events": {
+    "sequence": [
+     {
+      "who": "reader",
+      "where": "a pull request",
+      "what": "Reviews a rename and misses a deleted unsubscribe guard",
+      "when": "opening"
+     },
+     {
+      "who": "Simons and Chabris; Drew",
+      "where": "labs, radiology",
+      "what": "Viewers and radiologists miss a gorilla in plain view",
+      "when": "1999, 2013"
+     },
+     {
+      "who": "pilots",
+      "where": "Boeing 727 simulator",
+      "what": "Two of eight land through a plane on the runway",
+      "when": "1980"
+     },
+     {
+      "who": "engineers",
+      "where": "startups",
+      "what": "Eight case files of misses, each with who could have caught it",
+      "when": "past decade"
+     },
+     {
+      "who": "author",
+      "where": "essay",
+      "what": "Sorts misses into two channels of blindness",
+      "when": "section 3"
+     },
+     {
+      "who": "Orai team",
+      "where": "Orai",
+      "what": "Vendor switch strips punctuation; weeks of cleanup stall the roadmap",
+      "when": "section 4"
+     },
+     {
+      "who": "author",
+      "where": "essay",
+      "what": "Proposes the triangle: developer, technical peer, standard holder",
+      "when": "section 5"
+     },
+     {
+      "who": "Orai and CopyCat teams",
+      "where": "Techstars; CopyCat",
+      "what": "Triangle lifts lesson completion 10% to 95% and accuracy 75% to 95%",
+      "when": "section 5"
+     },
+     {
+      "who": "peer reviewer",
+      "where": "draft feedback",
+      "what": "Objects that machines should watch; author answers that tools are crystallized attention",
+      "when": "section 6"
+     },
+     {
+      "who": "author",
+      "where": "essay",
+      "what": "Lays out seven alignment habits mapped to Bungay's gaps",
+      "when": "section 7"
+     },
+     {
+      "who": "author, reader",
+      "where": "essay",
+      "what": "Closes: the gorilla is already in your codebase",
+      "when": "ending"
+     }
+    ],
+    "causality": [
+     "high load -> narrower attention -> misses",
+     "misses -> unticketed cleanup -> stalled roadmap -> more load",
+     "second attention system -> earlier catch -> less rework"
+    ],
+    "narrative_schema": "investigation: a staged test, case files, a diagnosis, a remedy"
+   },
+   "plot": {
+    "themes": [
+     "inattentional blindness",
+     "attention as a finite budget",
+     "structure over effort",
+     "diverse perspectives catch different misses"
+    ],
+    "summary": "The essay tricks the reader into missing a bug, uses gorilla studies to show that experts look without seeing, and walks through eight startup case files. It argues that blindness is what makes startups slow and that a developer with a technical peer and a standard holder catches what one person cannot.",
+    "moral": "You can't out-focus blindness; put more than one attention system on the work.",
+    "central_obstacle": "Finite attention under load",
+    "central_conflict": "Individual effort versus structural coverage",
+    "narrative_archetype": "Investigation with a prescription",
+    "plot_arc": "demonstration -> evidence -> case files -> taxonomy -> cost -> fix -> objection -> practice -> moral"
+   },
+   "setting": {
+    "locations": [
+     "pull requests and diffs (story-level)",
+     "psychology labs and a CT reading room (scene)",
+     "a flight simulator (scene)",
+     "Orai and CopyCat offices (story-level)",
+     "customer, finance and ops desks (scene)"
+    ],
+    "time_period": "1980 to 2026, centred on the past decade of startups",
+    "atmosphere": "Matter-of-fact and diagnostic"
+   }
+  },
+  "discourse": {
+   "revelation": {
+    "suspense": "What did the reader miss in the diff, and who could have caught each case file's bug",
+    "curiosity": "Why skilled, careful teams miss obvious defects",
+    "surprises": [
+     "The rename was perfect, but a deletion was the bug (opening)",
+     "Experts looked straight at the gorilla (section 1)",
+     "Focus causes blindness rather than curing it (ending)"
+    ]
+   },
+   "temporal_order": {
+    "structure": "nonlinear",
+    "duration": "about four decades of examples",
+    "flashbacks": [
+     "1999 and 2013 gorilla studies",
+     "1980 NASA simulator",
+     "Orai and CopyCat incidents"
+    ],
+    "time_jumps": [
+     "present test -> 1999 -> 2013 -> 1980 -> past decade -> present practice"
+    ],
+    "scene_duration": [
+     "Opening diff: minutes",
+     "Case files: weeks to a year each"
+    ]
+   }
+  },
+  "narration": {
+   "perspective": {
+    "point_of_view": "1st person",
+    "focalization": [
+     "Opening: reader as 'you'",
+     "Case files: external summary",
+     "Fix and objection: author"
+    ],
+    "dialogue_speakers": [
+     "the peer reviewer",
+     "a teammate",
+     "users and customers (quoted)"
+    ]
+   },
+   "style": {
+    "allusions": [
+     "Thinking, Fast and Slow",
+     "The Art of Action",
+     "Karl Popper",
+     "jidoka and andon cords",
+     "Gender Shades"
+    ],
+    "figurative_language": [
+     "attention is a budget",
+     "the gorilla as any unmatched defect",
+     "tools are crystallized attention; the triangle is the quarry"
+    ],
+    "imagery": [
+     "a gorilla thumping its chest",
+     "a plane on the runway through a head-up display"
+    ],
+    "sentence_complexity": "Short, plain sentences with frequent short punch lines",
+    "evaluative_language": [
+     "None of these came from incompetence",
+     "Talent doesn't fix attention. Coverage does."
+    ]
+   }
+  }
+ }
+}

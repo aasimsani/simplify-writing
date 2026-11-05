@@ -1,0 +1,82 @@
+{
+ "story": {
+  "agents": {
+   "major_characters": [
+    {"name": "The author-narrator (Aasim Sani)", "role": "Guide and witness; recounts a decade of incidents and argues for a fix", "attributes": ["founder", "COO at Orai", "founding engineer", "standard holder on some problems, technical peer on others"], "emotion_trajectory": "confident -> candid about own misses -> resolved", "motivation_trajectory": "make the reader feel the blindness -> diagnose it -> prescribe a structure", "trope": "the seasoned practitioner"},
+    {"name": "You (the reader)", "role": "Test subject in the opening diff review; addressed throughout", "attributes": ["engineer", "primed", "under load"], "emotion_trajectory": "confident -> caught out -> enlisted", "motivation_trajectory": "verify the rename -> recognise the miss -> adopt the triangle", "trope": "the mark in a magic trick"},
+    {"name": "The technical peer / the standard holder", "role": "The two watchers the essay proposes", "attributes": ["second engineer", "PM, ops lead or finance owner"], "emotion_trajectory": null, "motivation_trajectory": null, "trope": "the second pair of eyes"}
+   ],
+   "supporting_characters": [
+    {"name": "Daniel Simons and Christopher Chabris", "description": "Ran the 1999 gorilla study"},
+    {"name": "Trafton Drew", "description": "Hid a gorilla in CT scans for radiologists"},
+    {"name": "Daniel Kahneman", "description": "Names the 'what you see is all there is' trap"},
+    {"name": "Joy Buolamwini", "description": "Exposed skewed facial-analysis benchmarks"},
+    {"name": "The peer reviewer of the draft", "description": "Argues machines should watch instead"},
+    {"name": "Stephen Bungay", "description": "Supplies the three-gaps model"},
+    {"name": "Engineers, customers, finance, a sales lead, a prospect", "description": "Cast of the eight case files"}
+   ]
+  },
+  "social_network": {
+   "relationships": ["Developer-technical peer: reviewer checks code against intent", "Developer-standard holder: owner of 'done' checks intent against reality", "Author-reader: tester and test subject, then allies", "Author-peer reviewer: friendly disagreement, partially resolved"]
+  },
+  "events": {
+   "sequence": [
+    {"who": "reader", "where": "a pull request", "what": "Reviews a rename and misses a deleted unsubscribe guard", "when": "opening"},
+    {"who": "Simons and Chabris; Drew", "where": "labs, radiology", "what": "Viewers and radiologists miss a gorilla in plain view", "when": "1999, 2013"},
+    {"who": "pilots", "where": "Boeing 727 simulator", "what": "Two of eight land through a plane on the runway", "when": "1980"},
+    {"who": "engineers", "where": "startups", "what": "Eight case files of misses, each with who could have caught it", "when": "past decade"},
+    {"who": "author", "where": "essay", "what": "Sorts misses into two channels of blindness", "when": "section 3"},
+    {"who": "Orai team", "where": "Orai", "what": "Vendor switch strips punctuation; weeks of cleanup stall the roadmap", "when": "section 4"},
+    {"who": "author", "where": "essay", "what": "Proposes the triangle: developer, technical peer, standard holder", "when": "section 5"},
+    {"who": "Orai and CopyCat teams", "where": "Techstars; CopyCat", "what": "Triangle lifts lesson completion 10% to 95% and accuracy 75% to 95%", "when": "section 5"},
+    {"who": "peer reviewer", "where": "draft feedback", "what": "Objects that machines should watch; author answers that tools are crystallized attention", "when": "section 6"},
+    {"who": "author", "where": "essay", "what": "Lays out seven alignment habits mapped to Bungay's gaps", "when": "section 7"},
+    {"who": "author, reader", "where": "essay", "what": "Closes: the gorilla is already in your codebase", "when": "ending"}
+   ],
+   "causality": ["high load -> narrower attention -> misses", "misses -> unticketed cleanup -> stalled roadmap -> more load", "second attention system -> earlier catch -> less rework"],
+   "narrative_schema": "investigation: a staged test, case files, a diagnosis, a remedy"
+  },
+  "plot": {
+   "themes": ["inattentional blindness", "attention as a finite budget", "structure over effort", "diverse perspectives catch different misses"],
+   "summary": "The essay tricks the reader into missing a bug, uses gorilla studies to show that experts look without seeing, and walks through eight startup case files. It argues that blindness is what makes startups slow and that a developer with a technical peer and a standard holder catches what one person cannot.",
+   "moral": "You can't out-focus blindness; put more than one attention system on the work.",
+   "central_obstacle": "Finite attention under load",
+   "central_conflict": "Individual effort versus structural coverage",
+   "narrative_archetype": "Investigation with a prescription",
+   "plot_arc": "demonstration -> evidence -> case files -> taxonomy -> cost -> fix -> objection -> practice -> moral"
+  },
+  "setting": {
+   "locations": ["pull requests and diffs (story-level)", "psychology labs and a CT reading room (scene)", "a flight simulator (scene)", "Orai and CopyCat offices (story-level)", "customer, finance and ops desks (scene)"],
+   "time_period": "1980 to 2026, centred on the past decade of startups",
+   "atmosphere": "Matter-of-fact and diagnostic"
+  }
+ },
+ "discourse": {
+  "revelation": {
+   "suspense": "What did the reader miss in the diff, and who could have caught each case file's bug",
+   "curiosity": "Why skilled, careful teams miss obvious defects",
+   "surprises": ["The rename was perfect, but a deletion was the bug (opening)", "Experts looked straight at the gorilla (section 1)", "Focus causes blindness rather than curing it (ending)"]
+  },
+  "temporal_order": {
+   "structure": "nonlinear",
+   "duration": "about four decades of examples",
+   "flashbacks": ["1999 and 2013 gorilla studies", "1980 NASA simulator", "Orai and CopyCat incidents"],
+   "time_jumps": ["present test -> 1999 -> 2013 -> 1980 -> past decade -> present practice"],
+   "scene_duration": ["Opening diff: minutes", "Case files: weeks to a year each"]
+  }
+ },
+ "narration": {
+  "perspective": {
+   "point_of_view": "1st person",
+   "focalization": ["Opening: reader as 'you'", "Case files: external summary", "Fix and objection: author"],
+   "dialogue_speakers": ["the peer reviewer", "a teammate", "users and customers (quoted)"]
+  },
+  "style": {
+   "allusions": ["Thinking, Fast and Slow", "The Art of Action", "Karl Popper", "jidoka and andon cords", "Gender Shades"],
+   "figurative_language": ["attention is a budget", "the gorilla as any unmatched defect", "tools are crystallized attention; the triangle is the quarry"],
+   "imagery": ["a gorilla thumping its chest", "a plane on the runway through a head-up display"],
+   "sentence_complexity": "Short, plain sentences with frequent short punch lines",
+   "evaluative_language": ["None of these came from incompetence", "Talent doesn't fix attention. Coverage does."]
+  }
+ }
+}

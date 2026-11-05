@@ -7,3 +7,7 @@ vale/styles/ai-tells/
 vale/styles/config/templates/
 vale/styles/.vale-config/
 .DS_Store
+
+# writing-shape work directories and reports
+work/
+shape-report*.html

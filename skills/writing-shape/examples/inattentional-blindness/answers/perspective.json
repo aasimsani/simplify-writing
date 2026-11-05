@@ -1,0 +1,19 @@
+{
+"PER_POV_001": "first_person",
+"PER_POV_007": "present",
+"PER_POV_008": "3",
+"PER_POV_009": "frequent_or_structural",
+"PER_POV_003": "homodiegetic_minor_character",
+"PER_FOC_001": "2",
+"PER_FOC_002": "single_focal_character",
+"PER_FOC_003": "5",
+"PER_FOC_005": "0_none",
+"PER_FOC_007": "reliable_or_neutral_reporter",
+"PER_FOC_008": "5_highly_intrusive_narrator_almost_a_character_in_its_own_right",
+"PER_FOC_009": "4_frequent_moralizing_or_didactic_passages",
+"PER_DIA_001": "2_dialogue_is_rare_but_present",
+"PER_DIA_002": "standard_speech_tags_and_action_beats",
+"PER_DIA_003": ["philosophical_or_thematic_debate", "advance_plot_or_deliver_crucial_information"],
+"PER_DIA_006": "yes",
+"PER_DIA_005": "mixed_direct_and_indirect_speech"
+}

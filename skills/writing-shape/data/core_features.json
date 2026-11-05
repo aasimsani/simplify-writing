@@ -1,0 +1,87 @@
+{
+  "_source": "StoryScope (arXiv:2604.03136v6), Table 16 and Appendix I. paper_human / paper_ai are the published means (scale = 1-5 mean, ordinal = mean 0-based code, option = share of stories). Gap = human - ai.",
+  "core": [
+    {"theme": "Thematic over-determination", "lean": "ai", "label": "Thematic explicitness and moralizing", "id": "SIT_MET_303", "option": null, "paper_human": 3.28, "paper_ai": 3.94},
+    {"theme": "Thematic over-determination", "lean": "ai", "label": "Moral / philosophical weighting", "id": "SIT_GEN_010", "option": null, "paper_human": 3.26, "paper_ai": 3.68},
+    {"theme": "Thematic over-determination", "lean": "ai", "label": "Thematic unity", "id": "PLT_THM_008", "option": null, "paper_human": 4.41, "paper_ai": 4.74},
+    {"theme": "Thematic over-determination", "lean": "ai", "label": "Narrator comments on the theme", "id": "SIT_MET_501", "option": "yes", "paper_human": 0.52, "paper_ai": 0.77},
+    {"theme": "Thematic over-determination", "lean": "ai", "label": "Dialogue as philosophical debate", "id": "PER_DIA_003", "option": "philosophical_or_thematic_debate", "paper_human": 0.34, "paper_ai": 0.59},
+    {"theme": "Thematic over-determination", "lean": "ai", "label": "References are implicit echoes", "id": "SIT_MET_008", "option": "Primarily implicit echoes (genres, archetypes, unnamed myths)", "paper_human": 0.50, "paper_ai": 0.72},
+
+    {"theme": "Sensory and embodied performativity", "lean": "ai", "label": "Emotion shown through the body", "id": "AGENT_EMO_009", "option": "embodied_sensations_and_metaphors", "paper_human": 0.38, "paper_ai": 0.81},
+    {"theme": "Sensory and embodied performativity", "lean": "ai", "label": "Setting mirrors inner state", "id": "SET_ATM_022", "option": null, "paper_human": 3.58, "paper_ai": 4.07},
+    {"theme": "Sensory and embodied performativity", "lean": "ai", "label": "Environmental emphasis", "id": "SET_LOC_014", "option": null, "paper_human": 2.83, "paper_ai": 3.21},
+    {"theme": "Sensory and embodied performativity", "lean": "ai", "label": "Smell imagery", "id": "SET_ATM_017", "option": "olfactory", "paper_human": 0.57, "paper_ai": 0.82},
+    {"theme": "Sensory and embodied performativity", "lean": "ai", "label": "Sensory density", "id": "SET_ATM_005", "option": null, "paper_human": 3.66, "paper_ai": 3.93},
+    {"theme": "Sensory and embodied performativity", "lean": "ai", "label": "Depth of interior access", "id": "PER_FOC_001", "option": null, "paper_human": 3.67, "paper_ai": 3.93},
+
+    {"theme": "Structural streamlining", "lean": "ai", "label": "Continuity of the causal chain", "id": "EVT_CAU_002", "option": null, "paper_human": 3.92, "paper_ai": 4.20},
+    {"theme": "Structural streamlining", "lean": "ai", "label": "Spatial granularity", "id": "SET_LOC_002", "option": null, "paper_human": 2.27, "paper_ai": 2.53},
+    {"theme": "Structural streamlining", "lean": "ai", "label": "Resolution by protagonist choice", "id": "PLT_CON_007", "option": "primarily_protagonist_choice", "paper_human": 0.46, "paper_ai": 0.69},
+    {"theme": "Structural streamlining", "lean": "ai", "label": "Lead introduced by description", "id": "AGENT_ATTR_001", "option": "external description (appearance/background summary)", "paper_human": 0.30, "paper_ai": 0.52},
+    {"theme": "Structural streamlining", "lean": "ai", "label": "No subplots", "id": "PLT_THM_009", "option": "no_subplots", "paper_human": 0.57, "paper_ai": 0.79},
+    {"theme": "Structural streamlining", "lean": "ai", "label": "Resolved by inner understanding", "id": "EVT_SCH_004", "option": "resolved_through_internal_understanding_or_acceptance", "paper_human": 0.27, "paper_ai": 0.47},
+    {"theme": "Structural streamlining", "lean": "ai", "label": "Opening spatial grounding", "id": "SET_LOC_004", "option": null, "paper_human": 2.12, "paper_ai": 2.33},
+    {"theme": "Structural streamlining", "lean": "ai", "label": "Investment before the threat", "id": "REV_SUS_007", "option": null, "paper_human": 2.76, "paper_ai": 2.99},
+
+    {"theme": "Intertextual richness", "lean": "human", "label": "Names specific texts or authors", "id": "SIT_MET_202", "option": "explicit_named_reference_to_specific_texts_or_authors", "paper_human": 0.47, "paper_ai": 0.24},
+    {"theme": "Intertextual richness", "lean": "human", "label": "Balanced explicit/implicit references", "id": "SIT_MET_008", "option": "Balanced mix of explicit and implicit", "paper_human": 0.37, "paper_ai": 0.16},
+
+    {"theme": "Reader engagement", "lean": "human", "label": "Fourth-wall permeability", "id": "SIT_MET_004", "option": null, "paper_human": 0.67, "paper_ai": 0.39},
+    {"theme": "Reader engagement", "lean": "human", "label": "Direct reader address", "id": "PER_POV_009", "option": null, "paper_human": 0.28, "paper_ai": 0.07},
+
+    {"theme": "Temporal complexity", "lean": "human", "label": "Recontextualization after surprise", "id": "REV_SUR_003", "option": null, "paper_human": 3.28, "paper_ai": 2.95},
+    {"theme": "Temporal complexity", "lean": "human", "label": "Chronological discontinuity", "id": "TMP_ORD_010", "option": null, "paper_human": 2.40, "paper_ai": 2.12},
+    {"theme": "Temporal complexity", "lean": "human", "label": "Time jumps that delay reveals", "id": "REV_DIS_003", "option": null, "paper_human": 1.96, "paper_ai": 1.68},
+    {"theme": "Temporal complexity", "lean": "human", "label": "Anachrony intensity", "id": "TMP_ORD_002", "option": null, "paper_human": 2.58, "paper_ai": 2.31},
+
+    {"theme": "Narrative diversity", "lean": "human", "label": "Location variety", "id": "SET_LOC_011", "option": null, "paper_human": 1.34, "paper_ai": 1.08},
+    {"theme": "Narrative diversity", "lean": "human", "label": "Dialogue-to-narration proportion", "id": "PER_DIA_001", "option": null, "paper_human": 2.95, "paper_ai": 2.70},
+    {"theme": "Narrative diversity", "lean": "human", "label": "Subplots parallel the theme", "id": "PLT_THM_009", "option": "directly_thematically_parallel", "paper_human": 0.42, "paper_ai": 0.21},
+    {"theme": "Narrative diversity", "lean": "human", "label": "Morally ambivalent protagonist", "id": "PLT_MOR_002", "option": "ambivalent_or_morally_mixed", "paper_human": 0.59, "paper_ai": 0.38},
+    {"theme": "Narrative diversity", "lean": "human", "label": "Emotions named outright", "id": "AGENT_EMO_009", "option": "explicit_emotion_labels", "paper_human": 0.29, "paper_ai": 0.08}
+  ],
+  "fingerprints": {
+    "_source": "Table 17: top fingerprint features per source. The direction of each is computed from the corpus at score time.",
+    "human": [
+      {"id": "AGENT_ATTR_001", "option": "in-dialogue (they speak before being described)", "label": "Lead introduced in dialogue"},
+      {"id": "PER_FOC_002", "option": "single_focal_character", "label": "Single focal character"},
+      {"id": "SIT_MET_104", "option": "no_direct_address", "label": "No direct address"},
+      {"id": "REV_DIS_001", "option": "back_loaded_key_revelations_near_end", "label": "Back-loaded revelations"},
+      {"id": "SIT_MET_012", "option": "crossover genre with literary aspirations (genre frame but clear stylistic/thematic ambition)", "label": "Crossover-genre ambition"}
+    ],
+    "claude": [
+      {"id": "EVT_SCH_003", "option": null, "label": "Strength of event escalation"},
+      {"id": "EVT_TYP_004", "option": null, "label": "Event-type diversity"},
+      {"id": "TMP_ORD_014", "option": "ends_with_brief_forward_epilogue_or_flashforward", "label": "Ends on an epilogue"},
+      {"id": "TMP_ORD_011", "option": "no_significant_dream_time", "label": "No dream or vision time"},
+      {"id": "SET_ATM_004", "option": "uncanny_or_haunted", "label": "Uncanny setting mood"}
+    ],
+    "gpt": [
+      {"id": "SOC_REL_012", "option": "salient_gossip_or_rumor_dynamics", "label": "Gossip and rumor"},
+      {"id": "TMP_DUR_012", "option": null, "label": "Narrator's temporal distance"},
+      {"id": "REV_SUS_005", "option": "sets_up_and_subverts_expectations", "label": "Subverts expectations"},
+      {"id": "TMP_DUR_006", "option": "no", "label": "No iterative narration"},
+      {"id": "SOC_DYN_021", "option": "partial_or_ambiguous", "label": "Ambiguous reconciliation"}
+    ],
+    "gemini": [
+      {"id": "SOC_DYN_008", "option": "network_expands_or_integrates", "label": "Social network expands"},
+      {"id": "PER_DIA_005", "option": "primarily_direct_quoted_speech", "label": "Mostly direct speech"},
+      {"id": "EVT_SCH_010", "option": "siege/ordeal", "label": "Siege or ordeal schema"},
+      {"id": "AGENT_ID_005", "option": "named personal name (e.g., 'Maria', 'Leon')", "label": "Lead has a personal name"},
+      {"id": "TMP_ORD_001", "option": "chronological_spine_with_frequent_flashbacks", "label": "Frequent flashbacks"}
+    ],
+    "deepseek": [
+      {"id": "PER_FOC_008", "option": null, "label": "Narrator presence"},
+      {"id": "AGENT_EMO_009", "option": "behavioral_cues_and_action_only", "label": "Emotion through behavior"},
+      {"id": "SIT_GEN_006", "option": null, "label": "Plot vs atmosphere orientation"},
+      {"id": "TMP_ORD_005", "option": "evenly_interleaved_throughout", "label": "Backstory evenly interleaved"},
+      {"id": "SIT_MET_006", "option": null, "label": "Embedded storytelling"}
+    ],
+    "kimi": [
+      {"id": "AGENT_ATTR_001", "option": "in-action event (we see them doing something significant)", "label": "Lead introduced in action"},
+      {"id": "PLT_STR_002", "option": "in_medias_res_with_backstory_revealed_later", "label": "Opens in medias res"},
+      {"id": "AGENT_ATTR_004", "option": "no", "label": "No explicit trait labels"}
+    ]
+  }
+}
